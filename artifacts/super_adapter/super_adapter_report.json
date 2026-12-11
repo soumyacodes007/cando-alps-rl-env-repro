@@ -1,0 +1,54 @@
+{
+  "source_adapters": [
+    "hermes",
+    "opencode",
+    "pi"
+  ],
+  "ranks_per_adapter": {
+    "hermes": 16,
+    "opencode": 16,
+    "pi": 16
+  },
+  "scalings_per_adapter": {
+    "hermes": 1.0,
+    "opencode": 1.0,
+    "pi": 1.0
+  },
+  "weights": {
+    "hermes": 0.3333333333333333,
+    "opencode": 0.3333333333333333,
+    "pi": 0.3333333333333333
+  },
+  "merged_rank": 48,
+  "merged_alpha": 48,
+  "combination_type": "cat",
+  "max_reconstruction_error": 0.0,
+  "orthogonality": {
+    "adapters": [
+      "hermes",
+      "opencode",
+      "pi"
+    ],
+    "vector_dim": 28672,
+    "expected_random_cosine": 0.005906,
+    "matrix": {
+      "hermes": {
+        "hermes": 1.0,
+        "opencode": 0.008043,
+        "pi": 0.002941
+      },
+      "opencode": {
+        "hermes": 0.008043,
+        "opencode": 1.0,
+        "pi": -0.007329
+      },
+      "pi": {
+        "hermes": 0.002941,
+        "opencode": -0.007329,
+        "pi": 1.0
+      }
+    },
+    "max_abs_off_diagonal": 0.008043,
+    "mean_abs_off_diagonal": 0.006104
+  }
+}

@@ -1,0 +1,50 @@
+{
+  "total_screened": 4,
+  "qualified_count": 3,
+  "too_hard_count": 1,
+  "too_easy_count": 0,
+  "qualification_rate": 0.75,
+  "qualified_task_ids": [
+    "train-0001-16c4200e",
+    "train-0017-b0ee8fe3",
+    "train-0026-3a04e751"
+  ],
+  "items": [
+    {
+      "task_id": "train-0001-16c4200e",
+      "split": "train",
+      "status": "qualified",
+      "strict_pass_rate": 0.0,
+      "mean_cs": 0.054,
+      "mean_reward": 0.054,
+      "reward_std": 0.003
+    },
+    {
+      "task_id": "train-0017-b0ee8fe3",
+      "split": "train",
+      "status": "qualified",
+      "strict_pass_rate": 0.0,
+      "mean_cs": 0.221,
+      "mean_reward": 0.221,
+      "reward_std": 0.003
+    },
+    {
+      "task_id": "train-0018-309fcca0",
+      "split": "train",
+      "status": "too_hard",
+      "strict_pass_rate": 0.0,
+      "mean_cs": 0.034,
+      "mean_reward": 0.034,
+      "reward_std": 0.004
+    },
+    {
+      "task_id": "train-0026-3a04e751",
+      "split": "train",
+      "status": "qualified",
+      "strict_pass_rate": 0.0,
+      "mean_cs": 0.0685,
+      "mean_reward": 0.0685,
+      "reward_std": 0.0035
+    }
+  ]
+}

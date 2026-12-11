@@ -1,0 +1,119 @@
+{
+  "mode": "smoke_check_only_no_gpu_learning",
+  "dropped_contamination_ids": [
+    "train-0367-81c4a513"
+  ],
+  "screening": {
+    "total": 4,
+    "qualified": 3,
+    "rate": 0.75
+  },
+  "step_logs": [
+    {
+      "step": 1,
+      "task_id": "train-0001-16c4200e",
+      "step_wall_s": 19.289,
+      "harnesses": {
+        "hermes": {
+          "mean_reward": 0.0575,
+          "degenerate": false,
+          "datums": 3,
+          "trainable_tokens": 30
+        },
+        "pi": {
+          "mean_reward": 0.0555,
+          "degenerate": false,
+          "datums": 3,
+          "trainable_tokens": 30
+        },
+        "opencode": {
+          "mean_reward": 0.0425,
+          "degenerate": false,
+          "datums": 3,
+          "trainable_tokens": 30
+        }
+      }
+    },
+    {
+      "step": 2,
+      "task_id": "train-0017-b0ee8fe3",
+      "step_wall_s": 23.666,
+      "harnesses": {
+        "hermes": {
+          "mean_reward": 0.1795,
+          "degenerate": false,
+          "datums": 3,
+          "trainable_tokens": 30
+        },
+        "pi": {
+          "mean_reward": 0.2175,
+          "degenerate": false,
+          "datums": 3,
+          "trainable_tokens": 30
+        },
+        "opencode": {
+          "mean_reward": 0.201,
+          "degenerate": false,
+          "datums": 3,
+          "trainable_tokens": 30
+        }
+      }
+    }
+  ],
+  "cost_attribution": {
+    "num_adapters": 3,
+    "steps": 2,
+    "tokens_trained": 180,
+    "packed_wall_seconds": 42.96,
+    "estimated_packed_cost_usd": 0.0894,
+    "cost_comparison_note": "Measured packed wall time only. Separate-node comparison must be measured on live GPUs."
+  },
+  "super_adapter_algebra_check": {
+    "dir": "C:\\Users\\soumy\\Desktop\\openenv-cando-harness\\artifacts\\super_adapter",
+    "merged_rank": 48,
+    "weights": {
+      "hermes": 0.3333333333333333,
+      "opencode": 0.3333333333333333,
+      "pi": 0.3333333333333333
+    },
+    "max_reconstruction_error": 0.0
+  },
+  "measured_baselines_val": {
+    "init_grid": {
+      "count": 4,
+      "mean_cs": 0.1295,
+      "cs_ci95": 0.1026,
+      "mean_hc_geo": 0.975,
+      "mean_hc_flow": 0.2983,
+      "hcm_compliant_rate": 0.0,
+      "strict_pass_rate": 0.0,
+      "mean_tool_calls": 1.0,
+      "mean_time_s": 2.6172
+    },
+    "scripted_repair": {
+      "count": 4,
+      "mean_cs": 0.1098,
+      "cs_ci95": 0.1187,
+      "mean_hc_geo": 0.8275,
+      "mean_hc_flow": 0.2046,
+      "hcm_compliant_rate": 0.0,
+      "strict_pass_rate": 0.0,
+      "mean_tool_calls": 6.75,
+      "mean_time_s": 2.9855
+    },
+    "oracle_reference": {
+      "count": 4,
+      "mean_cs": 1.0,
+      "cs_ci95": 0.0,
+      "mean_hc_geo": 1.0,
+      "mean_hc_flow": 1.0,
+      "hcm_compliant_rate": 1.0,
+      "strict_pass_rate": 1.0,
+      "mean_tool_calls": 0.0,
+      "mean_time_s": 1.9332
+    }
+  },
+  "artifacts": {
+    "before_after_panel": "C:\\Users\\soumy\\Desktop\\openenv-cando-harness\\artifacts\\before_after_panel.png"
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "model": "Qwen3_5_4B",
+  "dataset": {
+    "hf_repo": "your-hf-user/alps-bench-train",
+    "hf_split": "train",
+    "input_column": "instruction",
+    "output_column": "constraints_json"
+  },
+  "recipe": {
+    "reward_fn": "alps_bench_reward_fn",
+    "learning_rate": 2e-05,
+    "lora_rank": 16,
+    "thinking_enabled": false,
+    "dashboard": "https://dojo.modal.dev"
+  }
+}
