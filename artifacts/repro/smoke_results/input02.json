@@ -1,0 +1,18 @@
+{
+  "run_id": "input02_rep00",
+  "input_idx": 2,
+  "rep_idx": 0,
+  "metrics": {
+    "best_score": 0.5,
+    "iterations": 21,
+    "is_compliant": false,
+    "exit_reason": "max_iterations",
+    "duration_seconds": 1074.676,
+    "started_at": "2026-12-09T15:26:18.701890",
+    "completed_at": "2026-12-09T15:44:13.378175"
+  },
+  "mode": "full",
+  "run_seed": 20280726,
+  "inference_profile": "fast",
+  "initial_layout_sha256": "a91d7cc1eff74cb5a904d6073dd7724daedc69c4d432de62a1630a2e51bf94a6"
+}

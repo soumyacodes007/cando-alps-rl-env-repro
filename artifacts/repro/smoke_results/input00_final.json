@@ -1,0 +1,6426 @@
+{
+  "raw_requirements": {
+    "id": "c6465196-74b0-408d-a994-16be090776a5",
+    "elements": [
+      {
+        "class": "Layout Polygon",
+        "polygon": [
+          [
+            16.6,
+            29.5
+          ],
+          [
+            16.3,
+            16.8
+          ],
+          [
+            39.2,
+            16.9
+          ],
+          [
+            88.8,
+            15.4
+          ],
+          [
+            88.9,
+            18.4
+          ],
+          [
+            86.8,
+            39.4
+          ],
+          [
+            83.8,
+            51.6
+          ],
+          [
+            34.2,
+            51.6
+          ],
+          [
+            27.6,
+            48.5
+          ],
+          [
+            24.4,
+            45.5
+          ],
+          [
+            22.1,
+            42.4
+          ]
+        ]
+      },
+      {
+        "class": "Entrance",
+        "polygon": [
+          [
+            71.6,
+            16.99
+          ],
+          [
+            71.0,
+            16.19
+          ],
+          [
+            86.0,
+            15.59
+          ],
+          [
+            85.0,
+            16.29
+          ]
+        ]
+      },
+      {
+        "class": "Exit",
+        "polygon": [
+          [
+            29.0,
+            17.5
+          ],
+          [
+            28.5,
+            17.0
+          ],
+          [
+            39.1,
+            17.0
+          ],
+          [
+            38.5,
+            17.4
+          ]
+        ]
+      },
+      {
+        "class": "Car Service Area",
+        "width": 5.6,
+        "height": 6.6
+      },
+      {
+        "class": "Car Service Area",
+        "width": 5.6,
+        "height": 6.6
+      },
+      {
+        "class": "Car Service Area",
+        "width": 5.6,
+        "height": 6.6
+      },
+      {
+        "class": "Car Service Area",
+        "width": 5.6,
+        "height": 6.6
+      },
+      {
+        "class": "EV Service Area",
+        "width": 2.8,
+        "height": 5.9
+      },
+      {
+        "class": "EV Service Area",
+        "width": 2.8,
+        "height": 5.9
+      },
+      {
+        "class": "Shop",
+        "width": 8.4,
+        "height": 11.0
+      },
+      {
+        "class": "Underground Access Point",
+        "width": 2.2,
+        "height": 2.4
+      },
+      {
+        "class": "Underground Service Facility",
+        "width": 2.4,
+        "height": 7.5
+      },
+      {
+        "class": "Underground Service Facility",
+        "width": 2.4,
+        "height": 7.5
+      },
+      {
+        "class": "Underground Service Facility",
+        "width": 2.4,
+        "height": 7.5
+      },
+      {
+        "class": "Underground Service Facility",
+        "width": 2.4,
+        "height": 7.4
+      },
+      {
+        "class": "Underground Service Facility",
+        "width": 2.4,
+        "height": 7.5
+      },
+      {
+        "class": "Underground Service Facility",
+        "width": 2.4,
+        "height": 7.5
+      }
+    ]
+  },
+  "constraints": {
+    "elements": [
+      {
+        "class": "Layout Polygon",
+        "polygon": [
+          [
+            16.6,
+            29.5
+          ],
+          [
+            16.3,
+            16.8
+          ],
+          [
+            39.2,
+            16.9
+          ],
+          [
+            88.8,
+            15.4
+          ],
+          [
+            88.9,
+            18.4
+          ],
+          [
+            86.8,
+            39.4
+          ],
+          [
+            83.8,
+            51.6
+          ],
+          [
+            34.2,
+            51.6
+          ],
+          [
+            27.6,
+            48.5
+          ],
+          [
+            24.4,
+            45.5
+          ],
+          [
+            22.1,
+            42.4
+          ]
+        ]
+      },
+      {
+        "class": "Entrance",
+        "polygon": [
+          [
+            71.6,
+            16.99
+          ],
+          [
+            71.0,
+            16.19
+          ],
+          [
+            86.0,
+            15.59
+          ],
+          [
+            85.0,
+            16.29
+          ]
+        ]
+      },
+      {
+        "class": "Exit",
+        "polygon": [
+          [
+            29.0,
+            17.5
+          ],
+          [
+            28.5,
+            17.0
+          ],
+          [
+            39.1,
+            17.0
+          ],
+          [
+            38.5,
+            17.4
+          ]
+        ]
+      },
+      {
+        "class": "Car Service Area",
+        "width": 5.6,
+        "height": 6.6
+      },
+      {
+        "class": "Car Service Area",
+        "width": 5.6,
+        "height": 6.6
+      },
+      {
+        "class": "Car Service Area",
+        "width": 5.6,
+        "height": 6.6
+      },
+      {
+        "class": "Car Service Area",
+        "width": 5.6,
+        "height": 6.6
+      },
+      {
+        "class": "EV Service Area",
+        "width": 2.8,
+        "height": 5.9
+      },
+      {
+        "class": "EV Service Area",
+        "width": 2.8,
+        "height": 5.9
+      },
+      {
+        "class": "Shop",
+        "width": 8.4,
+        "height": 11.0
+      },
+      {
+        "class": "Underground Access Point",
+        "width": 2.2,
+        "height": 2.4
+      },
+      {
+        "class": "Underground Service Facility",
+        "width": 2.4,
+        "height": 7.5
+      },
+      {
+        "class": "Underground Service Facility",
+        "width": 2.4,
+        "height": 7.5
+      },
+      {
+        "class": "Underground Service Facility",
+        "width": 2.4,
+        "height": 7.5
+      },
+      {
+        "class": "Underground Service Facility",
+        "width": 2.4,
+        "height": 7.4
+      },
+      {
+        "class": "Underground Service Facility",
+        "width": 2.4,
+        "height": 7.5
+      },
+      {
+        "class": "Underground Service Facility",
+        "width": 2.4,
+        "height": 7.5
+      }
+    ]
+  },
+  "initial_layout": {
+    "elements": [
+      {
+        "id": 0,
+        "class": "Layout Polygon",
+        "polygon": [
+          [
+            16.6,
+            29.5
+          ],
+          [
+            16.3,
+            16.8
+          ],
+          [
+            39.2,
+            16.9
+          ],
+          [
+            88.8,
+            15.4
+          ],
+          [
+            88.9,
+            18.4
+          ],
+          [
+            86.8,
+            39.4
+          ],
+          [
+            83.8,
+            51.6
+          ],
+          [
+            34.2,
+            51.6
+          ],
+          [
+            27.6,
+            48.5
+          ],
+          [
+            24.4,
+            45.5
+          ],
+          [
+            22.1,
+            42.4
+          ]
+        ]
+      },
+      {
+        "id": 1,
+        "class": "Entrance",
+        "polygon": [
+          [
+            71.6,
+            16.99
+          ],
+          [
+            71.0,
+            16.19
+          ],
+          [
+            86.0,
+            15.59
+          ],
+          [
+            85.0,
+            16.29
+          ]
+        ]
+      },
+      {
+        "id": 2,
+        "class": "Exit",
+        "polygon": [
+          [
+            29.0,
+            17.5
+          ],
+          [
+            28.5,
+            17.0
+          ],
+          [
+            39.1,
+            17.0
+          ],
+          [
+            38.5,
+            17.4
+          ]
+        ]
+      },
+      {
+        "id": 3,
+        "class": "Car Service Area",
+        "polygon": [
+          [
+            45.0,
+            30.0
+          ],
+          [
+            50.6,
+            30.0
+          ],
+          [
+            50.6,
+            36.6
+          ],
+          [
+            45.0,
+            36.6
+          ]
+        ]
+      },
+      {
+        "id": 4,
+        "class": "Car Service Area",
+        "polygon": [
+          [
+            51.0,
+            30.0
+          ],
+          [
+            56.6,
+            30.0
+          ],
+          [
+            56.6,
+            36.6
+          ],
+          [
+            51.0,
+            36.6
+          ]
+        ]
+      },
+      {
+        "id": 5,
+        "class": "Car Service Area",
+        "polygon": [
+          [
+            57.0,
+            30.0
+          ],
+          [
+            62.6,
+            30.0
+          ],
+          [
+            62.6,
+            36.6
+          ],
+          [
+            57.0,
+            36.6
+          ]
+        ]
+      },
+      {
+        "id": 6,
+        "class": "Car Service Area",
+        "polygon": [
+          [
+            63.0,
+            30.0
+          ],
+          [
+            68.6,
+            30.0
+          ],
+          [
+            68.6,
+            36.6
+          ],
+          [
+            63.0,
+            36.6
+          ]
+        ]
+      },
+      {
+        "id": 7,
+        "class": "EV Service Area",
+        "polygon": [
+          [
+            45.0,
+            40.0
+          ],
+          [
+            47.8,
+            40.0
+          ],
+          [
+            47.8,
+            45.9
+          ],
+          [
+            45.0,
+            45.9
+          ]
+        ]
+      },
+      {
+        "id": 8,
+        "class": "EV Service Area",
+        "polygon": [
+          [
+            48.2,
+            40.0
+          ],
+          [
+            51.0,
+            40.0
+          ],
+          [
+            51.0,
+            45.9
+          ],
+          [
+            48.2,
+            45.9
+          ]
+        ]
+      },
+      {
+        "id": 9,
+        "class": "Shop",
+        "polygon": [
+          [
+            35.0,
+            30.0
+          ],
+          [
+            43.4,
+            30.0
+          ],
+          [
+            43.4,
+            41.0
+          ],
+          [
+            35.0,
+            41.0
+          ]
+        ]
+      },
+      {
+        "id": 10,
+        "class": "Underground Access Point",
+        "polygon": [
+          [
+            45.0,
+            46.5
+          ],
+          [
+            47.2,
+            46.5
+          ],
+          [
+            47.2,
+            48.9
+          ],
+          [
+            45.0,
+            48.9
+          ]
+        ]
+      },
+      {
+        "id": 11,
+        "class": "Underground Service Facility",
+        "polygon": [
+          [
+            35.0,
+            26.0
+          ],
+          [
+            42.5,
+            26.0
+          ],
+          [
+            42.5,
+            28.4
+          ],
+          [
+            35.0,
+            28.4
+          ]
+        ]
+      },
+      {
+        "id": 12,
+        "class": "Underground Service Facility",
+        "polygon": [
+          [
+            43.0,
+            26.0
+          ],
+          [
+            50.5,
+            26.0
+          ],
+          [
+            50.5,
+            28.4
+          ],
+          [
+            43.0,
+            28.4
+          ]
+        ]
+      },
+      {
+        "id": 13,
+        "class": "Underground Service Facility",
+        "polygon": [
+          [
+            51.0,
+            26.0
+          ],
+          [
+            58.5,
+            26.0
+          ],
+          [
+            58.5,
+            28.4
+          ],
+          [
+            51.0,
+            28.4
+          ]
+        ]
+      },
+      {
+        "id": 14,
+        "class": "Underground Service Facility",
+        "polygon": [
+          [
+            59.0,
+            26.0
+          ],
+          [
+            66.5,
+            26.0
+          ],
+          [
+            66.5,
+            28.4
+          ],
+          [
+            59.0,
+            28.4
+          ]
+        ]
+      },
+      {
+        "id": 15,
+        "class": "Underground Service Facility",
+        "polygon": [
+          [
+            67.0,
+            26.0
+          ],
+          [
+            74.5,
+            26.0
+          ],
+          [
+            74.5,
+            28.4
+          ],
+          [
+            67.0,
+            28.4
+          ]
+        ]
+      },
+      {
+        "id": 16,
+        "class": "Underground Service Facility",
+        "polygon": [
+          [
+            75.0,
+            26.0
+          ],
+          [
+            82.5,
+            26.0
+          ],
+          [
+            82.5,
+            28.4
+          ],
+          [
+            75.0,
+            28.4
+          ]
+        ]
+      }
+    ]
+  },
+  "weights": null,
+  "max_iterations": 20,
+  "n_branches": 4,
+  "branch_steps": 10,
+  "local_patience": -1,
+  "patience": -1,
+  "plateau_patience": 21,
+  "n_candidates": 6,
+  "history_window": 6,
+  "log_dir": "/mnt/repro/runs/smoke_test_5_fast/cando_eval/input00_rep00",
+  "current_layout": {
+    "elements": [
+      {
+        "id": 0,
+        "class": "Layout Polygon",
+        "polygon": [
+          [
+            16.6,
+            29.5
+          ],
+          [
+            16.3,
+            16.8
+          ],
+          [
+            39.2,
+            16.9
+          ],
+          [
+            88.8,
+            15.4
+          ],
+          [
+            88.9,
+            18.4
+          ],
+          [
+            86.8,
+            39.4
+          ],
+          [
+            83.8,
+            51.6
+          ],
+          [
+            34.2,
+            51.6
+          ],
+          [
+            27.6,
+            48.5
+          ],
+          [
+            24.4,
+            45.5
+          ],
+          [
+            22.1,
+            42.4
+          ]
+        ]
+      },
+      {
+        "id": 1,
+        "class": "Entrance",
+        "polygon": [
+          [
+            71.6,
+            16.99
+          ],
+          [
+            71.0,
+            16.19
+          ],
+          [
+            86.0,
+            15.59
+          ],
+          [
+            85.0,
+            16.29
+          ]
+        ]
+      },
+      {
+        "id": 2,
+        "class": "Exit",
+        "polygon": [
+          [
+            29.0,
+            17.5
+          ],
+          [
+            28.5,
+            17.0
+          ],
+          [
+            39.1,
+            17.0
+          ],
+          [
+            38.5,
+            17.4
+          ]
+        ]
+      },
+      {
+        "id": 3,
+        "class": "Car Service Area",
+        "polygon": [
+          [
+            50.95,
+            29.550000000000008
+          ],
+          [
+            56.550000000000004,
+            29.550000000000008
+          ],
+          [
+            56.550000000000004,
+            36.150000000000006
+          ],
+          [
+            50.95,
+            36.150000000000006
+          ]
+        ],
+        "bbox": {
+          "min_x": 50.95,
+          "min_y": 29.550000000000008,
+          "max_x": 56.550000000000004,
+          "max_y": 36.150000000000006
+        }
+      },
+      {
+        "id": 4,
+        "class": "Car Service Area",
+        "polygon": [
+          [
+            50.95,
+            22.450000000000003
+          ],
+          [
+            56.550000000000004,
+            22.450000000000003
+          ],
+          [
+            56.550000000000004,
+            29.050000000000004
+          ],
+          [
+            50.95,
+            29.050000000000004
+          ]
+        ],
+        "bbox": {
+          "min_x": 50.95,
+          "min_y": 22.450000000000003,
+          "max_x": 56.550000000000004,
+          "max_y": 29.050000000000004
+        }
+      },
+      {
+        "id": 5,
+        "class": "Car Service Area",
+        "polygon": [
+          [
+            57.05,
+            29.550000000000008
+          ],
+          [
+            62.65,
+            29.550000000000008
+          ],
+          [
+            62.65,
+            36.150000000000006
+          ],
+          [
+            57.05,
+            36.150000000000006
+          ]
+        ],
+        "bbox": {
+          "min_x": 57.05,
+          "min_y": 29.550000000000008,
+          "max_x": 62.65,
+          "max_y": 36.150000000000006
+        }
+      },
+      {
+        "id": 6,
+        "class": "Car Service Area",
+        "polygon": [
+          [
+            57.05,
+            22.450000000000003
+          ],
+          [
+            62.64999999999999,
+            22.450000000000003
+          ],
+          [
+            62.64999999999999,
+            29.050000000000004
+          ],
+          [
+            57.05,
+            29.050000000000004
+          ]
+        ],
+        "bbox": {
+          "min_x": 57.05,
+          "min_y": 22.450000000000003,
+          "max_x": 62.64999999999999,
+          "max_y": 29.050000000000004
+        }
+      },
+      {
+        "id": 7,
+        "class": "EV Service Area",
+        "polygon": [
+          [
+            80.35714285714286,
+            45.199999999999996
+          ],
+          [
+            83.15714285714284,
+            45.199999999999996
+          ],
+          [
+            83.15714285714284,
+            51.099999999999994
+          ],
+          [
+            80.35714285714286,
+            51.099999999999994
+          ]
+        ],
+        "bbox": {
+          "min_x": 80.35714285714286,
+          "min_y": 45.199999999999996,
+          "max_x": 83.15714285714284,
+          "max_y": 51.099999999999994
+        }
+      },
+      {
+        "id": 8,
+        "class": "EV Service Area",
+        "polygon": [
+          [
+            77.35714285714286,
+            45.199999999999996
+          ],
+          [
+            80.15714285714284,
+            45.199999999999996
+          ],
+          [
+            80.15714285714284,
+            51.099999999999994
+          ],
+          [
+            77.35714285714286,
+            51.099999999999994
+          ]
+        ],
+        "bbox": {
+          "min_x": 77.35714285714286,
+          "min_y": 45.199999999999996,
+          "max_x": 80.15714285714284,
+          "max_y": 51.099999999999994
+        }
+      },
+      {
+        "id": 9,
+        "class": "Shop",
+        "polygon": [
+          [
+            16.320114973098665,
+            17.65153386117666
+          ],
+          [
+            24.717772348756125,
+            17.45316400190916
+          ],
+          [
+            24.977542402558807,
+            28.450096279555837
+          ],
+          [
+            16.57988502690134,
+            28.648466138823338
+          ]
+        ],
+        "bbox": {
+          "min_x": 16.320114973098665,
+          "min_y": 17.45316400190916,
+          "max_x": 24.977542402558807,
+          "max_y": 28.648466138823338
+        },
+        "rotation_deg": 1.3531919537796995
+      },
+      {
+        "id": 10,
+        "class": "Underground Access Point",
+        "polygon": [
+          [
+            74.86842105263159,
+            48.699999999999996
+          ],
+          [
+            77.06842105263158,
+            48.699999999999996
+          ],
+          [
+            77.06842105263158,
+            51.099999999999994
+          ],
+          [
+            74.86842105263159,
+            51.099999999999994
+          ]
+        ],
+        "bbox": {
+          "min_x": 74.86842105263159,
+          "min_y": 48.699999999999996,
+          "max_x": 77.06842105263158,
+          "max_y": 51.099999999999994
+        }
+      },
+      {
+        "id": 11,
+        "class": "Underground Service Facility",
+        "polygon": [
+          [
+            35.0,
+            26.0
+          ],
+          [
+            42.5,
+            26.0
+          ],
+          [
+            42.5,
+            28.4
+          ],
+          [
+            35.0,
+            28.4
+          ]
+        ]
+      },
+      {
+        "id": 12,
+        "class": "Underground Service Facility",
+        "polygon": [
+          [
+            43.0,
+            26.0
+          ],
+          [
+            50.5,
+            26.0
+          ],
+          [
+            50.5,
+            28.4
+          ],
+          [
+            43.0,
+            28.4
+          ]
+        ]
+      },
+      {
+        "id": 13,
+        "class": "Underground Service Facility",
+        "polygon": [
+          [
+            51.0,
+            26.0
+          ],
+          [
+            58.5,
+            26.0
+          ],
+          [
+            58.5,
+            28.4
+          ],
+          [
+            51.0,
+            28.4
+          ]
+        ]
+      },
+      {
+        "id": 14,
+        "class": "Underground Service Facility",
+        "polygon": [
+          [
+            59.0,
+            26.0
+          ],
+          [
+            66.5,
+            26.0
+          ],
+          [
+            66.5,
+            28.4
+          ],
+          [
+            59.0,
+            28.4
+          ]
+        ]
+      },
+      {
+        "id": 15,
+        "class": "Underground Service Facility",
+        "polygon": [
+          [
+            67.0,
+            26.0
+          ],
+          [
+            74.5,
+            26.0
+          ],
+          [
+            74.5,
+            28.4
+          ],
+          [
+            67.0,
+            28.4
+          ]
+        ]
+      },
+      {
+        "id": 16,
+        "class": "Underground Service Facility",
+        "polygon": [
+          [
+            75.0,
+            26.0
+          ],
+          [
+            82.5,
+            26.0
+          ],
+          [
+            82.5,
+            28.4
+          ],
+          [
+            75.0,
+            28.4
+          ]
+        ]
+      }
+    ]
+  },
+  "iteration": 2,
+  "iterations_without_improvement": 0,
+  "iterations_since_best_changed": 0,
+  "pre_fanout_layout": null,
+  "pre_fanout_score": 0.0,
+  "current_round": 1,
+  "branch_id": null,
+  "verification": {
+    "valid": true,
+    "compliant": true,
+    "score": 1.0,
+    "feedback": {
+      "assembly": {
+        "compliant": true,
+        "score": 1.0,
+        "feedback": "COMPLIANT: All assembly rules satisfied."
+      },
+      "hard_constraints": {
+        "compliant": true,
+        "score": 1.0,
+        "feedback": "COMPLIANT: All hard constraints satisfied."
+      },
+      "orientation": {
+        "compliant": true,
+        "score": 1.0,
+        "feedback": "COMPLIANT: All orientation rules satisfied."
+      },
+      "proximity": {
+        "compliant": true,
+        "score": 1.0,
+        "feedback": "COMPLIANT: All proximity rules satisfied."
+      },
+      "flow": {
+        "compliant": true,
+        "score": 1.0,
+        "feedback": "COMPLIANT: All 10 routes reachable. Quality score=1.0000.\n\ncar (10 routes):\n  avg_length=86.8m  max_length=124.5m  total_turns=88  total_sharp_turns=38"
+      }
+    }
+  },
+  "prev_verification": {
+    "valid": true,
+    "compliant": false,
+    "score": 0.925,
+    "feedback": {
+      "assembly": {
+        "compliant": false,
+        "score": 0.9,
+        "feedback": "VIOLATIONS:\n- [FORMATION]: Car Service Area elements [3, 4, 5, 6] do not form the required rectangular arrangement. Detected: single-line 1x4 orientation=horizontal"
+      },
+      "hard_constraints": {
+        "compliant": true,
+        "score": 1.0,
+        "feedback": "COMPLIANT: All hard constraints satisfied."
+      },
+      "orientation": {
+        "compliant": true,
+        "score": 1.0,
+        "feedback": "COMPLIANT: All orientation rules satisfied."
+      },
+      "proximity": {
+        "compliant": false,
+        "score": 0.8,
+        "feedback": "VIOLATIONS:\n- [STACKING] R1: Each Underground Access Point must be stacked against an edge of the Layout Polygon, within 20m of at least one Car Service Area or Underground Service Facility.. element 10 (Underground Access Point) \u2194 Layout Polygon distance=6.75. Underground Access Point (ID: 10) is not stacked against Layout Polygon\n- [STACKING] R14: The longer edge of Shop should preferably be placed proximally adjacent to an edge of Layout Polygon.. element 9 (Shop). Shop (ID: 9) satisfies neither adjacency against Layout Polygon nor stacking against Layout Polygon"
+      },
+      "flow": {
+        "compliant": true,
+        "score": 1.0,
+        "feedback": "COMPLIANT: All 10 routes reachable. Quality score=1.0000.\n\ncar (10 routes):\n  avg_length=78.7m  max_length=113.8m  total_turns=88  total_sharp_turns=30"
+      }
+    }
+  },
+  "plan": {
+    "assembly": {
+      "actions": [
+        {
+          "action": "Re-cluster Car Service Areas into a 2x2 grid",
+          "steps": [
+            "Cluster Car Service Area elements [3, 4, 5, 6] into a 2x2 rectangular grid formation",
+            "Center the new 2x2 grid in the available open space (approx. x=55, y=29) to maximize clearance from the Shop and maintain flow corridors"
+          ],
+          "grounding": "visual"
+        }
+      ]
+    },
+    "hard_constraints": {
+      "actions": []
+    },
+    "orientation": {
+      "actions": []
+    },
+    "proximity": {
+      "actions": [
+        {
+          "action": "Stack boundary elements (Shop and USF) against Layout Polygon",
+          "steps": [
+            "Stack element 9 (Shop) source_edge=longer against element 0 (Layout Polygon) side=left distance=0.5 location_mode=available_space",
+            "Stack element 10 (Underground Access Point) source_edge=longer against element 0 (Layout Polygon) side=top distance=0.5 location_mode=available_space"
+          ],
+          "grounding": "visual"
+        }
+      ]
+    },
+    "flow": {
+      "actions": []
+    }
+  },
+  "candidates": [
+    {
+      "elements": [
+        {
+          "id": 0,
+          "class": "Layout Polygon",
+          "polygon": [
+            [
+              16.6,
+              29.5
+            ],
+            [
+              16.3,
+              16.8
+            ],
+            [
+              39.2,
+              16.9
+            ],
+            [
+              88.8,
+              15.4
+            ],
+            [
+              88.9,
+              18.4
+            ],
+            [
+              86.8,
+              39.4
+            ],
+            [
+              83.8,
+              51.6
+            ],
+            [
+              34.2,
+              51.6
+            ],
+            [
+              27.6,
+              48.5
+            ],
+            [
+              24.4,
+              45.5
+            ],
+            [
+              22.1,
+              42.4
+            ]
+          ]
+        },
+        {
+          "id": 1,
+          "class": "Entrance",
+          "polygon": [
+            [
+              71.6,
+              16.99
+            ],
+            [
+              71.0,
+              16.19
+            ],
+            [
+              86.0,
+              15.59
+            ],
+            [
+              85.0,
+              16.29
+            ]
+          ]
+        },
+        {
+          "id": 2,
+          "class": "Exit",
+          "polygon": [
+            [
+              29.0,
+              17.5
+            ],
+            [
+              28.5,
+              17.0
+            ],
+            [
+              39.1,
+              17.0
+            ],
+            [
+              38.5,
+              17.4
+            ]
+          ]
+        },
+        {
+          "id": 3,
+          "class": "Car Service Area",
+          "polygon": [
+            [
+              50.95,
+              22.45
+            ],
+            [
+              56.550000000000004,
+              22.45
+            ],
+            [
+              56.550000000000004,
+              29.05
+            ],
+            [
+              50.95,
+              29.05
+            ]
+          ],
+          "bbox": {
+            "min_x": 50.95,
+            "min_y": 22.45,
+            "max_x": 56.550000000000004,
+            "max_y": 29.05
+          }
+        },
+        {
+          "id": 4,
+          "class": "Car Service Area",
+          "polygon": [
+            [
+              57.05,
+              22.45
+            ],
+            [
+              62.65,
+              22.45
+            ],
+            [
+              62.65,
+              29.05
+            ],
+            [
+              57.05,
+              29.05
+            ]
+          ],
+          "bbox": {
+            "min_x": 57.05,
+            "min_y": 22.45,
+            "max_x": 62.65,
+            "max_y": 29.05
+          }
+        },
+        {
+          "id": 5,
+          "class": "Car Service Area",
+          "polygon": [
+            [
+              50.95,
+              29.55
+            ],
+            [
+              56.550000000000004,
+              29.55
+            ],
+            [
+              56.550000000000004,
+              36.150000000000006
+            ],
+            [
+              50.95,
+              36.150000000000006
+            ]
+          ],
+          "bbox": {
+            "min_x": 50.95,
+            "min_y": 29.55,
+            "max_x": 56.550000000000004,
+            "max_y": 36.150000000000006
+          }
+        },
+        {
+          "id": 6,
+          "class": "Car Service Area",
+          "polygon": [
+            [
+              57.05,
+              29.55
+            ],
+            [
+              62.64999999999999,
+              29.55
+            ],
+            [
+              62.64999999999999,
+              36.150000000000006
+            ],
+            [
+              57.05,
+              36.150000000000006
+            ]
+          ],
+          "bbox": {
+            "min_x": 57.05,
+            "min_y": 29.55,
+            "max_x": 62.64999999999999,
+            "max_y": 36.150000000000006
+          }
+        },
+        {
+          "id": 7,
+          "class": "EV Service Area",
+          "polygon": [
+            [
+              80.35714285714286,
+              45.199999999999996
+            ],
+            [
+              83.15714285714284,
+              45.199999999999996
+            ],
+            [
+              83.15714285714284,
+              51.099999999999994
+            ],
+            [
+              80.35714285714286,
+              51.099999999999994
+            ]
+          ],
+          "bbox": {
+            "min_x": 80.35714285714286,
+            "min_y": 45.199999999999996,
+            "max_x": 83.15714285714284,
+            "max_y": 51.099999999999994
+          }
+        },
+        {
+          "id": 8,
+          "class": "EV Service Area",
+          "polygon": [
+            [
+              77.35714285714286,
+              45.199999999999996
+            ],
+            [
+              80.15714285714284,
+              45.199999999999996
+            ],
+            [
+              80.15714285714284,
+              51.099999999999994
+            ],
+            [
+              77.35714285714286,
+              51.099999999999994
+            ]
+          ],
+          "bbox": {
+            "min_x": 77.35714285714286,
+            "min_y": 45.199999999999996,
+            "max_x": 80.15714285714284,
+            "max_y": 51.099999999999994
+          }
+        },
+        {
+          "id": 9,
+          "class": "Shop",
+          "polygon": [
+            [
+              34.87128628526993,
+              30.10071879081041
+            ],
+            [
+              43.26894366092739,
+              29.90234893154291
+            ],
+            [
+              43.528713714730074,
+              40.89928120918959
+            ],
+            [
+              35.13105633907261,
+              41.09765106845709
+            ]
+          ],
+          "bbox": {
+            "min_x": 34.87128628526993,
+            "min_y": 29.90234893154291,
+            "max_x": 43.528713714730074,
+            "max_y": 41.09765106845709
+          },
+          "rotation_deg": 1.3531919537796995
+        },
+        {
+          "id": 10,
+          "class": "Underground Access Point",
+          "polygon": [
+            [
+              74.7684210526316,
+              51.1
+            ],
+            [
+              74.7684210526316,
+              48.90000000000001
+            ],
+            [
+              77.16842105263159,
+              48.90000000000001
+            ],
+            [
+              77.16842105263159,
+              51.1
+            ]
+          ],
+          "bbox": {
+            "min_x": 74.7684210526316,
+            "min_y": 48.90000000000001,
+            "max_x": 77.16842105263159,
+            "max_y": 51.1
+          },
+          "rotation_deg": 90.0
+        },
+        {
+          "id": 11,
+          "class": "Underground Service Facility",
+          "polygon": [
+            [
+              35.0,
+              26.0
+            ],
+            [
+              42.5,
+              26.0
+            ],
+            [
+              42.5,
+              28.4
+            ],
+            [
+              35.0,
+              28.4
+            ]
+          ]
+        },
+        {
+          "id": 12,
+          "class": "Underground Service Facility",
+          "polygon": [
+            [
+              43.0,
+              26.0
+            ],
+            [
+              50.5,
+              26.0
+            ],
+            [
+              50.5,
+              28.4
+            ],
+            [
+              43.0,
+              28.4
+            ]
+          ]
+        },
+        {
+          "id": 13,
+          "class": "Underground Service Facility",
+          "polygon": [
+            [
+              51.0,
+              26.0
+            ],
+            [
+              58.5,
+              26.0
+            ],
+            [
+              58.5,
+              28.4
+            ],
+            [
+              51.0,
+              28.4
+            ]
+          ]
+        },
+        {
+          "id": 14,
+          "class": "Underground Service Facility",
+          "polygon": [
+            [
+              59.0,
+              26.0
+            ],
+            [
+              66.5,
+              26.0
+            ],
+            [
+              66.5,
+              28.4
+            ],
+            [
+              59.0,
+              28.4
+            ]
+          ]
+        },
+        {
+          "id": 15,
+          "class": "Underground Service Facility",
+          "polygon": [
+            [
+              67.0,
+              26.0
+            ],
+            [
+              74.5,
+              26.0
+            ],
+            [
+              74.5,
+              28.4
+            ],
+            [
+              67.0,
+              28.4
+            ]
+          ]
+        },
+        {
+          "id": 16,
+          "class": "Underground Service Facility",
+          "polygon": [
+            [
+              75.0,
+              26.0
+            ],
+            [
+              82.5,
+              26.0
+            ],
+            [
+              82.5,
+              28.4
+            ],
+            [
+              75.0,
+              28.4
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "elements": [
+        {
+          "id": 0,
+          "class": "Layout Polygon",
+          "polygon": [
+            [
+              16.6,
+              29.5
+            ],
+            [
+              16.3,
+              16.8
+            ],
+            [
+              39.2,
+              16.9
+            ],
+            [
+              88.8,
+              15.4
+            ],
+            [
+              88.9,
+              18.4
+            ],
+            [
+              86.8,
+              39.4
+            ],
+            [
+              83.8,
+              51.6
+            ],
+            [
+              34.2,
+              51.6
+            ],
+            [
+              27.6,
+              48.5
+            ],
+            [
+              24.4,
+              45.5
+            ],
+            [
+              22.1,
+              42.4
+            ]
+          ]
+        },
+        {
+          "id": 1,
+          "class": "Entrance",
+          "polygon": [
+            [
+              71.6,
+              16.99
+            ],
+            [
+              71.0,
+              16.19
+            ],
+            [
+              86.0,
+              15.59
+            ],
+            [
+              85.0,
+              16.29
+            ]
+          ]
+        },
+        {
+          "id": 2,
+          "class": "Exit",
+          "polygon": [
+            [
+              29.0,
+              17.5
+            ],
+            [
+              28.5,
+              17.0
+            ],
+            [
+              39.1,
+              17.0
+            ],
+            [
+              38.5,
+              17.4
+            ]
+          ]
+        },
+        {
+          "id": 3,
+          "class": "Car Service Area",
+          "polygon": [
+            [
+              50.95,
+              29.550000000000008
+            ],
+            [
+              56.550000000000004,
+              29.550000000000008
+            ],
+            [
+              56.550000000000004,
+              36.150000000000006
+            ],
+            [
+              50.95,
+              36.150000000000006
+            ]
+          ],
+          "bbox": {
+            "min_x": 50.95,
+            "min_y": 29.550000000000008,
+            "max_x": 56.550000000000004,
+            "max_y": 36.150000000000006
+          }
+        },
+        {
+          "id": 4,
+          "class": "Car Service Area",
+          "polygon": [
+            [
+              50.95,
+              22.450000000000003
+            ],
+            [
+              56.550000000000004,
+              22.450000000000003
+            ],
+            [
+              56.550000000000004,
+              29.050000000000004
+            ],
+            [
+              50.95,
+              29.050000000000004
+            ]
+          ],
+          "bbox": {
+            "min_x": 50.95,
+            "min_y": 22.450000000000003,
+            "max_x": 56.550000000000004,
+            "max_y": 29.050000000000004
+          }
+        },
+        {
+          "id": 5,
+          "class": "Car Service Area",
+          "polygon": [
+            [
+              57.05,
+              29.550000000000008
+            ],
+            [
+              62.65,
+              29.550000000000008
+            ],
+            [
+              62.65,
+              36.150000000000006
+            ],
+            [
+              57.05,
+              36.150000000000006
+            ]
+          ],
+          "bbox": {
+            "min_x": 57.05,
+            "min_y": 29.550000000000008,
+            "max_x": 62.65,
+            "max_y": 36.150000000000006
+          }
+        },
+        {
+          "id": 6,
+          "class": "Car Service Area",
+          "polygon": [
+            [
+              57.05,
+              22.450000000000003
+            ],
+            [
+              62.64999999999999,
+              22.450000000000003
+            ],
+            [
+              62.64999999999999,
+              29.050000000000004
+            ],
+            [
+              57.05,
+              29.050000000000004
+            ]
+          ],
+          "bbox": {
+            "min_x": 57.05,
+            "min_y": 22.450000000000003,
+            "max_x": 62.64999999999999,
+            "max_y": 29.050000000000004
+          }
+        },
+        {
+          "id": 7,
+          "class": "EV Service Area",
+          "polygon": [
+            [
+              80.35714285714286,
+              45.199999999999996
+            ],
+            [
+              83.15714285714284,
+              45.199999999999996
+            ],
+            [
+              83.15714285714284,
+              51.099999999999994
+            ],
+            [
+              80.35714285714286,
+              51.099999999999994
+            ]
+          ],
+          "bbox": {
+            "min_x": 80.35714285714286,
+            "min_y": 45.199999999999996,
+            "max_x": 83.15714285714284,
+            "max_y": 51.099999999999994
+          }
+        },
+        {
+          "id": 8,
+          "class": "EV Service Area",
+          "polygon": [
+            [
+              77.35714285714286,
+              45.199999999999996
+            ],
+            [
+              80.15714285714284,
+              45.199999999999996
+            ],
+            [
+              80.15714285714284,
+              51.099999999999994
+            ],
+            [
+              77.35714285714286,
+              51.099999999999994
+            ]
+          ],
+          "bbox": {
+            "min_x": 77.35714285714286,
+            "min_y": 45.199999999999996,
+            "max_x": 80.15714285714284,
+            "max_y": 51.099999999999994
+          }
+        },
+        {
+          "id": 9,
+          "class": "Shop",
+          "polygon": [
+            [
+              34.87128628526993,
+              30.10071879081041
+            ],
+            [
+              43.26894366092739,
+              29.90234893154291
+            ],
+            [
+              43.528713714730074,
+              40.89928120918959
+            ],
+            [
+              35.13105633907261,
+              41.09765106845709
+            ]
+          ],
+          "bbox": {
+            "min_x": 34.87128628526993,
+            "min_y": 29.90234893154291,
+            "max_x": 43.528713714730074,
+            "max_y": 41.09765106845709
+          },
+          "rotation_deg": 1.3531919537796995
+        },
+        {
+          "id": 10,
+          "class": "Underground Access Point",
+          "polygon": [
+            [
+              74.86842105263159,
+              48.699999999999996
+            ],
+            [
+              77.06842105263158,
+              48.699999999999996
+            ],
+            [
+              77.06842105263158,
+              51.099999999999994
+            ],
+            [
+              74.86842105263159,
+              51.099999999999994
+            ]
+          ],
+          "bbox": {
+            "min_x": 74.86842105263159,
+            "min_y": 48.699999999999996,
+            "max_x": 77.06842105263158,
+            "max_y": 51.099999999999994
+          }
+        },
+        {
+          "id": 11,
+          "class": "Underground Service Facility",
+          "polygon": [
+            [
+              35.0,
+              26.0
+            ],
+            [
+              42.5,
+              26.0
+            ],
+            [
+              42.5,
+              28.4
+            ],
+            [
+              35.0,
+              28.4
+            ]
+          ]
+        },
+        {
+          "id": 12,
+          "class": "Underground Service Facility",
+          "polygon": [
+            [
+              43.0,
+              26.0
+            ],
+            [
+              50.5,
+              26.0
+            ],
+            [
+              50.5,
+              28.4
+            ],
+            [
+              43.0,
+              28.4
+            ]
+          ]
+        },
+        {
+          "id": 13,
+          "class": "Underground Service Facility",
+          "polygon": [
+            [
+              51.0,
+              26.0
+            ],
+            [
+              58.5,
+              26.0
+            ],
+            [
+              58.5,
+              28.4
+            ],
+            [
+              51.0,
+              28.4
+            ]
+          ]
+        },
+        {
+          "id": 14,
+          "class": "Underground Service Facility",
+          "polygon": [
+            [
+              59.0,
+              26.0
+            ],
+            [
+              66.5,
+              26.0
+            ],
+            [
+              66.5,
+              28.4
+            ],
+            [
+              59.0,
+              28.4
+            ]
+          ]
+        },
+        {
+          "id": 15,
+          "class": "Underground Service Facility",
+          "polygon": [
+            [
+              67.0,
+              26.0
+            ],
+            [
+              74.5,
+              26.0
+            ],
+            [
+              74.5,
+              28.4
+            ],
+            [
+              67.0,
+              28.4
+            ]
+          ]
+        },
+        {
+          "id": 16,
+          "class": "Underground Service Facility",
+          "polygon": [
+            [
+              75.0,
+              26.0
+            ],
+            [
+              82.5,
+              26.0
+            ],
+            [
+              82.5,
+              28.4
+            ],
+            [
+              75.0,
+              28.4
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "elements": [
+        {
+          "id": 0,
+          "class": "Layout Polygon",
+          "polygon": [
+            [
+              16.6,
+              29.5
+            ],
+            [
+              16.3,
+              16.8
+            ],
+            [
+              39.2,
+              16.9
+            ],
+            [
+              88.8,
+              15.4
+            ],
+            [
+              88.9,
+              18.4
+            ],
+            [
+              86.8,
+              39.4
+            ],
+            [
+              83.8,
+              51.6
+            ],
+            [
+              34.2,
+              51.6
+            ],
+            [
+              27.6,
+              48.5
+            ],
+            [
+              24.4,
+              45.5
+            ],
+            [
+              22.1,
+              42.4
+            ]
+          ]
+        },
+        {
+          "id": 1,
+          "class": "Entrance",
+          "polygon": [
+            [
+              71.6,
+              16.99
+            ],
+            [
+              71.0,
+              16.19
+            ],
+            [
+              86.0,
+              15.59
+            ],
+            [
+              85.0,
+              16.29
+            ]
+          ]
+        },
+        {
+          "id": 2,
+          "class": "Exit",
+          "polygon": [
+            [
+              29.0,
+              17.5
+            ],
+            [
+              28.5,
+              17.0
+            ],
+            [
+              39.1,
+              17.0
+            ],
+            [
+              38.5,
+              17.4
+            ]
+          ]
+        },
+        {
+          "id": 3,
+          "class": "Car Service Area",
+          "polygon": [
+            [
+              51.2,
+              22.7
+            ],
+            [
+              56.800000000000004,
+              22.7
+            ],
+            [
+              56.800000000000004,
+              29.3
+            ],
+            [
+              51.2,
+              29.3
+            ]
+          ],
+          "bbox": {
+            "min_x": 51.2,
+            "min_y": 22.7,
+            "max_x": 56.800000000000004,
+            "max_y": 29.3
+          }
+        },
+        {
+          "id": 4,
+          "class": "Car Service Area",
+          "polygon": [
+            [
+              56.8,
+              22.7
+            ],
+            [
+              62.4,
+              22.7
+            ],
+            [
+              62.4,
+              29.3
+            ],
+            [
+              56.8,
+              29.3
+            ]
+          ],
+          "bbox": {
+            "min_x": 56.8,
+            "min_y": 22.7,
+            "max_x": 62.4,
+            "max_y": 29.3
+          }
+        },
+        {
+          "id": 5,
+          "class": "Car Service Area",
+          "polygon": [
+            [
+              51.2,
+              29.3
+            ],
+            [
+              56.800000000000004,
+              29.3
+            ],
+            [
+              56.800000000000004,
+              35.900000000000006
+            ],
+            [
+              51.2,
+              35.900000000000006
+            ]
+          ],
+          "bbox": {
+            "min_x": 51.2,
+            "min_y": 29.3,
+            "max_x": 56.800000000000004,
+            "max_y": 35.900000000000006
+          }
+        },
+        {
+          "id": 6,
+          "class": "Car Service Area",
+          "polygon": [
+            [
+              56.8,
+              29.3
+            ],
+            [
+              62.39999999999999,
+              29.3
+            ],
+            [
+              62.39999999999999,
+              35.900000000000006
+            ],
+            [
+              56.8,
+              35.900000000000006
+            ]
+          ],
+          "bbox": {
+            "min_x": 56.8,
+            "min_y": 29.3,
+            "max_x": 62.39999999999999,
+            "max_y": 35.900000000000006
+          }
+        },
+        {
+          "id": 7,
+          "class": "EV Service Area",
+          "polygon": [
+            [
+              80.35714285714286,
+              45.199999999999996
+            ],
+            [
+              83.15714285714284,
+              45.199999999999996
+            ],
+            [
+              83.15714285714284,
+              51.099999999999994
+            ],
+            [
+              80.35714285714286,
+              51.099999999999994
+            ]
+          ],
+          "bbox": {
+            "min_x": 80.35714285714286,
+            "min_y": 45.199999999999996,
+            "max_x": 83.15714285714284,
+            "max_y": 51.099999999999994
+          }
+        },
+        {
+          "id": 8,
+          "class": "EV Service Area",
+          "polygon": [
+            [
+              77.35714285714286,
+              45.199999999999996
+            ],
+            [
+              80.15714285714284,
+              45.199999999999996
+            ],
+            [
+              80.15714285714284,
+              51.099999999999994
+            ],
+            [
+              77.35714285714286,
+              51.099999999999994
+            ]
+          ],
+          "bbox": {
+            "min_x": 77.35714285714286,
+            "min_y": 45.199999999999996,
+            "max_x": 80.15714285714284,
+            "max_y": 51.099999999999994
+          }
+        },
+        {
+          "id": 9,
+          "class": "Shop",
+          "polygon": [
+            [
+              28.87128628526993,
+              30.10071879081041
+            ],
+            [
+              37.26894366092739,
+              29.90234893154291
+            ],
+            [
+              37.528713714730074,
+              40.89928120918959
+            ],
+            [
+              29.131056339072607,
+              41.09765106845709
+            ]
+          ],
+          "bbox": {
+            "min_x": 28.87128628526993,
+            "min_y": 29.90234893154291,
+            "max_x": 37.528713714730074,
+            "max_y": 41.09765106845709
+          },
+          "rotation_deg": 1.3531919537796995
+        },
+        {
+          "id": 10,
+          "class": "Underground Access Point",
+          "polygon": [
+            [
+              74.86842105263159,
+              48.699999999999996
+            ],
+            [
+              77.06842105263158,
+              48.699999999999996
+            ],
+            [
+              77.06842105263158,
+              51.099999999999994
+            ],
+            [
+              74.86842105263159,
+              51.099999999999994
+            ]
+          ],
+          "bbox": {
+            "min_x": 74.86842105263159,
+            "min_y": 48.699999999999996,
+            "max_x": 77.06842105263158,
+            "max_y": 51.099999999999994
+          }
+        },
+        {
+          "id": 11,
+          "class": "Underground Service Facility",
+          "polygon": [
+            [
+              35.00527587866621,
+              25.98363605154507
+            ],
+            [
+              42.50520437075505,
+              26.0163868309865
+            ],
+            [
+              42.49472412133379,
+              28.41636394845493
+            ],
+            [
+              34.99479562924495,
+              28.383613169013497
+            ]
+          ],
+          "bbox": {
+            "min_x": 34.99479562924495,
+            "min_y": 25.98363605154507,
+            "max_x": 42.50520437075505,
+            "max_y": 28.41636394845493
+          },
+          "rotation_deg": 359.74980167980243
+        },
+        {
+          "id": 12,
+          "class": "Underground Service Facility",
+          "polygon": [
+            [
+              23.799928492088842,
+              16.83275077944144
+            ],
+            [
+              31.299856984177683,
+              16.865501558882873
+            ],
+            [
+              31.28937673475642,
+              19.2654786763513
+            ],
+            [
+              23.78944824266758,
+              19.232727896909868
+            ]
+          ],
+          "bbox": {
+            "min_x": 23.78944824266758,
+            "min_y": 16.83275077944144,
+            "max_x": 31.299856984177683,
+            "max_y": 19.2654786763513
+          },
+          "rotation_deg": 359.74980167980243
+        },
+        {
+          "id": 13,
+          "class": "Underground Service Facility",
+          "polygon": [
+            [
+              31.29985698417768,
+              16.865501558882876
+            ],
+            [
+              38.79978547626652,
+              16.89825233832431
+            ],
+            [
+              38.78930522684526,
+              19.298229455792736
+            ],
+            [
+              31.289376734756416,
+              19.265478676351304
+            ]
+          ],
+          "bbox": {
+            "min_x": 31.289376734756416,
+            "min_y": 16.865501558882876,
+            "max_x": 38.79978547626652,
+            "max_y": 19.298229455792736
+          },
+          "rotation_deg": 359.74980167980243
+        },
+        {
+          "id": 14,
+          "class": "Underground Service Facility",
+          "polygon": [
+            [
+              35.45003575395558,
+              16.883624610279284
+            ],
+            [
+              42.94996424604442,
+              16.916375389720717
+            ],
+            [
+              42.93948399662316,
+              19.316352507189144
+            ],
+            [
+              35.43955550453432,
+              19.283601727747712
+            ]
+          ],
+          "bbox": {
+            "min_x": 35.43955550453432,
+            "min_y": 16.883624610279284,
+            "max_x": 42.94996424604442,
+            "max_y": 19.316352507189144
+          },
+          "rotation_deg": 359.74980167980243
+        },
+        {
+          "id": 15,
+          "class": "Underground Service Facility",
+          "polygon": [
+            [
+              35.45003575395558,
+              16.883624610279284
+            ],
+            [
+              42.94996424604442,
+              16.916375389720717
+            ],
+            [
+              42.93948399662316,
+              19.316352507189144
+            ],
+            [
+              35.43955550453432,
+              19.283601727747712
+            ]
+          ],
+          "bbox": {
+            "min_x": 35.43955550453432,
+            "min_y": 16.883624610279284,
+            "max_x": 42.94996424604442,
+            "max_y": 19.316352507189144
+          },
+          "rotation_deg": 359.74980167980243
+        },
+        {
+          "id": 16,
+          "class": "Underground Service Facility",
+          "polygon": [
+            [
+              35.45003575395558,
+              16.883624610279284
+            ],
+            [
+              42.94996424604442,
+              16.916375389720717
+            ],
+            [
+              42.93948399662316,
+              19.316352507189144
+            ],
+            [
+              35.43955550453432,
+              19.283601727747712
+            ]
+          ],
+          "bbox": {
+            "min_x": 35.43955550453432,
+            "min_y": 16.883624610279284,
+            "max_x": 42.94996424604442,
+            "max_y": 19.316352507189144
+          },
+          "rotation_deg": 359.74980167980243
+        }
+      ]
+    },
+    {
+      "elements": [
+        {
+          "id": 0,
+          "class": "Layout Polygon",
+          "polygon": [
+            [
+              16.6,
+              29.5
+            ],
+            [
+              16.3,
+              16.8
+            ],
+            [
+              39.2,
+              16.9
+            ],
+            [
+              88.8,
+              15.4
+            ],
+            [
+              88.9,
+              18.4
+            ],
+            [
+              86.8,
+              39.4
+            ],
+            [
+              83.8,
+              51.6
+            ],
+            [
+              34.2,
+              51.6
+            ],
+            [
+              27.6,
+              48.5
+            ],
+            [
+              24.4,
+              45.5
+            ],
+            [
+              22.1,
+              42.4
+            ]
+          ]
+        },
+        {
+          "id": 1,
+          "class": "Entrance",
+          "polygon": [
+            [
+              71.6,
+              16.99
+            ],
+            [
+              71.0,
+              16.19
+            ],
+            [
+              86.0,
+              15.59
+            ],
+            [
+              85.0,
+              16.29
+            ]
+          ]
+        },
+        {
+          "id": 2,
+          "class": "Exit",
+          "polygon": [
+            [
+              29.0,
+              17.5
+            ],
+            [
+              28.5,
+              17.0
+            ],
+            [
+              39.1,
+              17.0
+            ],
+            [
+              38.5,
+              17.4
+            ]
+          ]
+        },
+        {
+          "id": 3,
+          "class": "Car Service Area",
+          "polygon": [
+            [
+              45.0,
+              26.0
+            ],
+            [
+              50.6,
+              26.0
+            ],
+            [
+              50.6,
+              32.6
+            ],
+            [
+              45.0,
+              32.6
+            ]
+          ],
+          "bbox": {
+            "min_x": 45.0,
+            "min_y": 26.0,
+            "max_x": 50.6,
+            "max_y": 32.6
+          }
+        },
+        {
+          "id": 4,
+          "class": "Car Service Area",
+          "polygon": [
+            [
+              51.0,
+              26.0
+            ],
+            [
+              56.6,
+              26.0
+            ],
+            [
+              56.6,
+              32.6
+            ],
+            [
+              51.0,
+              32.6
+            ]
+          ],
+          "bbox": {
+            "min_x": 51.0,
+            "min_y": 26.0,
+            "max_x": 56.6,
+            "max_y": 32.6
+          }
+        },
+        {
+          "id": 5,
+          "class": "Car Service Area",
+          "polygon": [
+            [
+              57.0,
+              26.0
+            ],
+            [
+              62.6,
+              26.0
+            ],
+            [
+              62.6,
+              32.6
+            ],
+            [
+              57.0,
+              32.6
+            ]
+          ],
+          "bbox": {
+            "min_x": 57.0,
+            "min_y": 26.0,
+            "max_x": 62.6,
+            "max_y": 32.6
+          }
+        },
+        {
+          "id": 6,
+          "class": "Car Service Area",
+          "polygon": [
+            [
+              63.0,
+              26.0
+            ],
+            [
+              68.6,
+              26.0
+            ],
+            [
+              68.6,
+              32.6
+            ],
+            [
+              63.0,
+              32.6
+            ]
+          ],
+          "bbox": {
+            "min_x": 63.0,
+            "min_y": 26.0,
+            "max_x": 68.6,
+            "max_y": 32.6
+          }
+        },
+        {
+          "id": 7,
+          "class": "EV Service Area",
+          "polygon": [
+            [
+              80.35714285714286,
+              45.199999999999996
+            ],
+            [
+              83.15714285714284,
+              45.199999999999996
+            ],
+            [
+              83.15714285714284,
+              51.099999999999994
+            ],
+            [
+              80.35714285714286,
+              51.099999999999994
+            ]
+          ],
+          "bbox": {
+            "min_x": 80.35714285714286,
+            "min_y": 45.199999999999996,
+            "max_x": 83.15714285714284,
+            "max_y": 51.099999999999994
+          }
+        },
+        {
+          "id": 8,
+          "class": "EV Service Area",
+          "polygon": [
+            [
+              77.35714285714286,
+              45.199999999999996
+            ],
+            [
+              80.15714285714284,
+              45.199999999999996
+            ],
+            [
+              80.15714285714284,
+              51.099999999999994
+            ],
+            [
+              77.35714285714286,
+              51.099999999999994
+            ]
+          ],
+          "bbox": {
+            "min_x": 77.35714285714286,
+            "min_y": 45.199999999999996,
+            "max_x": 80.15714285714284,
+            "max_y": 51.099999999999994
+          }
+        },
+        {
+          "id": 9,
+          "class": "Shop",
+          "polygon": [
+            [
+              34.87128628526993,
+              30.10071879081041
+            ],
+            [
+              43.26894366092739,
+              29.90234893154291
+            ],
+            [
+              43.528713714730074,
+              40.89928120918959
+            ],
+            [
+              35.13105633907261,
+              41.09765106845709
+            ]
+          ],
+          "bbox": {
+            "min_x": 34.87128628526993,
+            "min_y": 29.90234893154291,
+            "max_x": 43.528713714730074,
+            "max_y": 41.09765106845709
+          },
+          "rotation_deg": 1.3531919537796995
+        },
+        {
+          "id": 10,
+          "class": "Underground Access Point",
+          "polygon": [
+            [
+              74.7684210526316,
+              51.1
+            ],
+            [
+              74.7684210526316,
+              48.90000000000001
+            ],
+            [
+              77.16842105263159,
+              48.90000000000001
+            ],
+            [
+              77.16842105263159,
+              51.1
+            ]
+          ],
+          "bbox": {
+            "min_x": 74.7684210526316,
+            "min_y": 48.90000000000001,
+            "max_x": 77.16842105263159,
+            "max_y": 51.1
+          },
+          "rotation_deg": 90.0
+        },
+        {
+          "id": 11,
+          "class": "Underground Service Facility",
+          "polygon": [
+            [
+              35.0,
+              26.0
+            ],
+            [
+              42.5,
+              26.0
+            ],
+            [
+              42.5,
+              28.4
+            ],
+            [
+              35.0,
+              28.4
+            ]
+          ]
+        },
+        {
+          "id": 12,
+          "class": "Underground Service Facility",
+          "polygon": [
+            [
+              43.0,
+              26.0
+            ],
+            [
+              50.5,
+              26.0
+            ],
+            [
+              50.5,
+              28.4
+            ],
+            [
+              43.0,
+              28.4
+            ]
+          ]
+        },
+        {
+          "id": 13,
+          "class": "Underground Service Facility",
+          "polygon": [
+            [
+              51.0,
+              26.0
+            ],
+            [
+              58.5,
+              26.0
+            ],
+            [
+              58.5,
+              28.4
+            ],
+            [
+              51.0,
+              28.4
+            ]
+          ]
+        },
+        {
+          "id": 14,
+          "class": "Underground Service Facility",
+          "polygon": [
+            [
+              59.0,
+              26.0
+            ],
+            [
+              66.5,
+              26.0
+            ],
+            [
+              66.5,
+              28.4
+            ],
+            [
+              59.0,
+              28.4
+            ]
+          ]
+        },
+        {
+          "id": 15,
+          "class": "Underground Service Facility",
+          "polygon": [
+            [
+              67.0,
+              26.0
+            ],
+            [
+              74.5,
+              26.0
+            ],
+            [
+              74.5,
+              28.4
+            ],
+            [
+              67.0,
+              28.4
+            ]
+          ]
+        },
+        {
+          "id": 16,
+          "class": "Underground Service Facility",
+          "polygon": [
+            [
+              75.0,
+              26.0
+            ],
+            [
+              82.5,
+              26.0
+            ],
+            [
+              82.5,
+              28.4
+            ],
+            [
+              75.0,
+              28.4
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "elements": [
+        {
+          "id": 0,
+          "class": "Layout Polygon",
+          "polygon": [
+            [
+              16.6,
+              29.5
+            ],
+            [
+              16.3,
+              16.8
+            ],
+            [
+              39.2,
+              16.9
+            ],
+            [
+              88.8,
+              15.4
+            ],
+            [
+              88.9,
+              18.4
+            ],
+            [
+              86.8,
+              39.4
+            ],
+            [
+              83.8,
+              51.6
+            ],
+            [
+              34.2,
+              51.6
+            ],
+            [
+              27.6,
+              48.5
+            ],
+            [
+              24.4,
+              45.5
+            ],
+            [
+              22.1,
+              42.4
+            ]
+          ]
+        },
+        {
+          "id": 1,
+          "class": "Entrance",
+          "polygon": [
+            [
+              71.6,
+              16.99
+            ],
+            [
+              71.0,
+              16.19
+            ],
+            [
+              86.0,
+              15.59
+            ],
+            [
+              85.0,
+              16.29
+            ]
+          ]
+        },
+        {
+          "id": 2,
+          "class": "Exit",
+          "polygon": [
+            [
+              29.0,
+              17.5
+            ],
+            [
+              28.5,
+              17.0
+            ],
+            [
+              39.1,
+              17.0
+            ],
+            [
+              38.5,
+              17.4
+            ]
+          ]
+        },
+        {
+          "id": 3,
+          "class": "Car Service Area",
+          "polygon": [
+            [
+              50.95,
+              29.550000000000008
+            ],
+            [
+              56.550000000000004,
+              29.550000000000008
+            ],
+            [
+              56.550000000000004,
+              36.150000000000006
+            ],
+            [
+              50.95,
+              36.150000000000006
+            ]
+          ],
+          "bbox": {
+            "min_x": 50.95,
+            "min_y": 29.550000000000008,
+            "max_x": 56.550000000000004,
+            "max_y": 36.150000000000006
+          }
+        },
+        {
+          "id": 4,
+          "class": "Car Service Area",
+          "polygon": [
+            [
+              50.95,
+              22.450000000000003
+            ],
+            [
+              56.550000000000004,
+              22.450000000000003
+            ],
+            [
+              56.550000000000004,
+              29.050000000000004
+            ],
+            [
+              50.95,
+              29.050000000000004
+            ]
+          ],
+          "bbox": {
+            "min_x": 50.95,
+            "min_y": 22.450000000000003,
+            "max_x": 56.550000000000004,
+            "max_y": 29.050000000000004
+          }
+        },
+        {
+          "id": 5,
+          "class": "Car Service Area",
+          "polygon": [
+            [
+              57.05,
+              29.550000000000008
+            ],
+            [
+              62.65,
+              29.550000000000008
+            ],
+            [
+              62.65,
+              36.150000000000006
+            ],
+            [
+              57.05,
+              36.150000000000006
+            ]
+          ],
+          "bbox": {
+            "min_x": 57.05,
+            "min_y": 29.550000000000008,
+            "max_x": 62.65,
+            "max_y": 36.150000000000006
+          }
+        },
+        {
+          "id": 6,
+          "class": "Car Service Area",
+          "polygon": [
+            [
+              57.05,
+              22.450000000000003
+            ],
+            [
+              62.64999999999999,
+              22.450000000000003
+            ],
+            [
+              62.64999999999999,
+              29.050000000000004
+            ],
+            [
+              57.05,
+              29.050000000000004
+            ]
+          ],
+          "bbox": {
+            "min_x": 57.05,
+            "min_y": 22.450000000000003,
+            "max_x": 62.64999999999999,
+            "max_y": 29.050000000000004
+          }
+        },
+        {
+          "id": 7,
+          "class": "EV Service Area",
+          "polygon": [
+            [
+              80.35714285714286,
+              45.199999999999996
+            ],
+            [
+              83.15714285714284,
+              45.199999999999996
+            ],
+            [
+              83.15714285714284,
+              51.099999999999994
+            ],
+            [
+              80.35714285714286,
+              51.099999999999994
+            ]
+          ],
+          "bbox": {
+            "min_x": 80.35714285714286,
+            "min_y": 45.199999999999996,
+            "max_x": 83.15714285714284,
+            "max_y": 51.099999999999994
+          }
+        },
+        {
+          "id": 8,
+          "class": "EV Service Area",
+          "polygon": [
+            [
+              77.35714285714286,
+              45.199999999999996
+            ],
+            [
+              80.15714285714284,
+              45.199999999999996
+            ],
+            [
+              80.15714285714284,
+              51.099999999999994
+            ],
+            [
+              77.35714285714286,
+              51.099999999999994
+            ]
+          ],
+          "bbox": {
+            "min_x": 77.35714285714286,
+            "min_y": 45.199999999999996,
+            "max_x": 80.15714285714284,
+            "max_y": 51.099999999999994
+          }
+        },
+        {
+          "id": 9,
+          "class": "Shop",
+          "polygon": [
+            [
+              63.93684210526316,
+              40.6
+            ],
+            [
+              72.33684210526314,
+              40.6
+            ],
+            [
+              72.33684210526314,
+              51.6
+            ],
+            [
+              63.93684210526315,
+              51.6
+            ]
+          ],
+          "bbox": {
+            "min_x": 63.93684210526315,
+            "min_y": 40.6,
+            "max_x": 72.33684210526314,
+            "max_y": 51.6
+          },
+          "rotation_deg": 360.0
+        },
+        {
+          "id": 10,
+          "class": "Underground Access Point",
+          "polygon": [
+            [
+              74.86842105263159,
+              48.699999999999996
+            ],
+            [
+              77.06842105263158,
+              48.699999999999996
+            ],
+            [
+              77.06842105263158,
+              51.099999999999994
+            ],
+            [
+              74.86842105263159,
+              51.099999999999994
+            ]
+          ],
+          "bbox": {
+            "min_x": 74.86842105263159,
+            "min_y": 48.699999999999996,
+            "max_x": 77.06842105263158,
+            "max_y": 51.099999999999994
+          }
+        },
+        {
+          "id": 11,
+          "class": "Underground Service Facility",
+          "polygon": [
+            [
+              35.0,
+              26.0
+            ],
+            [
+              42.5,
+              26.0
+            ],
+            [
+              42.5,
+              28.4
+            ],
+            [
+              35.0,
+              28.4
+            ]
+          ]
+        },
+        {
+          "id": 12,
+          "class": "Underground Service Facility",
+          "polygon": [
+            [
+              43.0,
+              26.0
+            ],
+            [
+              50.5,
+              26.0
+            ],
+            [
+              50.5,
+              28.4
+            ],
+            [
+              43.0,
+              28.4
+            ]
+          ]
+        },
+        {
+          "id": 13,
+          "class": "Underground Service Facility",
+          "polygon": [
+            [
+              51.0,
+              26.0
+            ],
+            [
+              58.5,
+              26.0
+            ],
+            [
+              58.5,
+              28.4
+            ],
+            [
+              51.0,
+              28.4
+            ]
+          ]
+        },
+        {
+          "id": 14,
+          "class": "Underground Service Facility",
+          "polygon": [
+            [
+              59.0,
+              26.0
+            ],
+            [
+              66.5,
+              26.0
+            ],
+            [
+              66.5,
+              28.4
+            ],
+            [
+              59.0,
+              28.4
+            ]
+          ]
+        },
+        {
+          "id": 15,
+          "class": "Underground Service Facility",
+          "polygon": [
+            [
+              67.0,
+              26.0
+            ],
+            [
+              74.5,
+              26.0
+            ],
+            [
+              74.5,
+              28.4
+            ],
+            [
+              67.0,
+              28.4
+            ]
+          ]
+        },
+        {
+          "id": 16,
+          "class": "Underground Service Facility",
+          "polygon": [
+            [
+              75.0,
+              26.0
+            ],
+            [
+              82.5,
+              26.0
+            ],
+            [
+              82.5,
+              28.4
+            ],
+            [
+              75.0,
+              28.4
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "elements": [
+        {
+          "id": 0,
+          "class": "Layout Polygon",
+          "polygon": [
+            [
+              16.6,
+              29.5
+            ],
+            [
+              16.3,
+              16.8
+            ],
+            [
+              39.2,
+              16.9
+            ],
+            [
+              88.8,
+              15.4
+            ],
+            [
+              88.9,
+              18.4
+            ],
+            [
+              86.8,
+              39.4
+            ],
+            [
+              83.8,
+              51.6
+            ],
+            [
+              34.2,
+              51.6
+            ],
+            [
+              27.6,
+              48.5
+            ],
+            [
+              24.4,
+              45.5
+            ],
+            [
+              22.1,
+              42.4
+            ]
+          ]
+        },
+        {
+          "id": 1,
+          "class": "Entrance",
+          "polygon": [
+            [
+              71.6,
+              16.99
+            ],
+            [
+              71.0,
+              16.19
+            ],
+            [
+              86.0,
+              15.59
+            ],
+            [
+              85.0,
+              16.29
+            ]
+          ]
+        },
+        {
+          "id": 2,
+          "class": "Exit",
+          "polygon": [
+            [
+              29.0,
+              17.5
+            ],
+            [
+              28.5,
+              17.0
+            ],
+            [
+              39.1,
+              17.0
+            ],
+            [
+              38.5,
+              17.4
+            ]
+          ]
+        },
+        {
+          "id": 3,
+          "class": "Car Service Area",
+          "polygon": [
+            [
+              50.95,
+              29.550000000000008
+            ],
+            [
+              56.550000000000004,
+              29.550000000000008
+            ],
+            [
+              56.550000000000004,
+              36.150000000000006
+            ],
+            [
+              50.95,
+              36.150000000000006
+            ]
+          ],
+          "bbox": {
+            "min_x": 50.95,
+            "min_y": 29.550000000000008,
+            "max_x": 56.550000000000004,
+            "max_y": 36.150000000000006
+          }
+        },
+        {
+          "id": 4,
+          "class": "Car Service Area",
+          "polygon": [
+            [
+              50.95,
+              22.450000000000003
+            ],
+            [
+              56.550000000000004,
+              22.450000000000003
+            ],
+            [
+              56.550000000000004,
+              29.050000000000004
+            ],
+            [
+              50.95,
+              29.050000000000004
+            ]
+          ],
+          "bbox": {
+            "min_x": 50.95,
+            "min_y": 22.450000000000003,
+            "max_x": 56.550000000000004,
+            "max_y": 29.050000000000004
+          }
+        },
+        {
+          "id": 5,
+          "class": "Car Service Area",
+          "polygon": [
+            [
+              57.05,
+              29.550000000000008
+            ],
+            [
+              62.65,
+              29.550000000000008
+            ],
+            [
+              62.65,
+              36.150000000000006
+            ],
+            [
+              57.05,
+              36.150000000000006
+            ]
+          ],
+          "bbox": {
+            "min_x": 57.05,
+            "min_y": 29.550000000000008,
+            "max_x": 62.65,
+            "max_y": 36.150000000000006
+          }
+        },
+        {
+          "id": 6,
+          "class": "Car Service Area",
+          "polygon": [
+            [
+              57.05,
+              22.450000000000003
+            ],
+            [
+              62.64999999999999,
+              22.450000000000003
+            ],
+            [
+              62.64999999999999,
+              29.050000000000004
+            ],
+            [
+              57.05,
+              29.050000000000004
+            ]
+          ],
+          "bbox": {
+            "min_x": 57.05,
+            "min_y": 22.450000000000003,
+            "max_x": 62.64999999999999,
+            "max_y": 29.050000000000004
+          }
+        },
+        {
+          "id": 7,
+          "class": "EV Service Area",
+          "polygon": [
+            [
+              80.35714285714286,
+              45.199999999999996
+            ],
+            [
+              83.15714285714284,
+              45.199999999999996
+            ],
+            [
+              83.15714285714284,
+              51.099999999999994
+            ],
+            [
+              80.35714285714286,
+              51.099999999999994
+            ]
+          ],
+          "bbox": {
+            "min_x": 80.35714285714286,
+            "min_y": 45.199999999999996,
+            "max_x": 83.15714285714284,
+            "max_y": 51.099999999999994
+          }
+        },
+        {
+          "id": 8,
+          "class": "EV Service Area",
+          "polygon": [
+            [
+              77.35714285714286,
+              45.199999999999996
+            ],
+            [
+              80.15714285714284,
+              45.199999999999996
+            ],
+            [
+              80.15714285714284,
+              51.099999999999994
+            ],
+            [
+              77.35714285714286,
+              51.099999999999994
+            ]
+          ],
+          "bbox": {
+            "min_x": 77.35714285714286,
+            "min_y": 45.199999999999996,
+            "max_x": 80.15714285714284,
+            "max_y": 51.099999999999994
+          }
+        },
+        {
+          "id": 9,
+          "class": "Shop",
+          "polygon": [
+            [
+              16.320114973098665,
+              17.65153386117666
+            ],
+            [
+              24.717772348756125,
+              17.45316400190916
+            ],
+            [
+              24.977542402558807,
+              28.450096279555837
+            ],
+            [
+              16.57988502690134,
+              28.648466138823338
+            ]
+          ],
+          "bbox": {
+            "min_x": 16.320114973098665,
+            "min_y": 17.45316400190916,
+            "max_x": 24.977542402558807,
+            "max_y": 28.648466138823338
+          },
+          "rotation_deg": 1.3531919537796995
+        },
+        {
+          "id": 10,
+          "class": "Underground Access Point",
+          "polygon": [
+            [
+              74.86842105263159,
+              48.699999999999996
+            ],
+            [
+              77.06842105263158,
+              48.699999999999996
+            ],
+            [
+              77.06842105263158,
+              51.099999999999994
+            ],
+            [
+              74.86842105263159,
+              51.099999999999994
+            ]
+          ],
+          "bbox": {
+            "min_x": 74.86842105263159,
+            "min_y": 48.699999999999996,
+            "max_x": 77.06842105263158,
+            "max_y": 51.099999999999994
+          }
+        },
+        {
+          "id": 11,
+          "class": "Underground Service Facility",
+          "polygon": [
+            [
+              35.0,
+              26.0
+            ],
+            [
+              42.5,
+              26.0
+            ],
+            [
+              42.5,
+              28.4
+            ],
+            [
+              35.0,
+              28.4
+            ]
+          ]
+        },
+        {
+          "id": 12,
+          "class": "Underground Service Facility",
+          "polygon": [
+            [
+              43.0,
+              26.0
+            ],
+            [
+              50.5,
+              26.0
+            ],
+            [
+              50.5,
+              28.4
+            ],
+            [
+              43.0,
+              28.4
+            ]
+          ]
+        },
+        {
+          "id": 13,
+          "class": "Underground Service Facility",
+          "polygon": [
+            [
+              51.0,
+              26.0
+            ],
+            [
+              58.5,
+              26.0
+            ],
+            [
+              58.5,
+              28.4
+            ],
+            [
+              51.0,
+              28.4
+            ]
+          ]
+        },
+        {
+          "id": 14,
+          "class": "Underground Service Facility",
+          "polygon": [
+            [
+              59.0,
+              26.0
+            ],
+            [
+              66.5,
+              26.0
+            ],
+            [
+              66.5,
+              28.4
+            ],
+            [
+              59.0,
+              28.4
+            ]
+          ]
+        },
+        {
+          "id": 15,
+          "class": "Underground Service Facility",
+          "polygon": [
+            [
+              67.0,
+              26.0
+            ],
+            [
+              74.5,
+              26.0
+            ],
+            [
+              74.5,
+              28.4
+            ],
+            [
+              67.0,
+              28.4
+            ]
+          ]
+        },
+        {
+          "id": 16,
+          "class": "Underground Service Facility",
+          "polygon": [
+            [
+              75.0,
+              26.0
+            ],
+            [
+              82.5,
+              26.0
+            ],
+            [
+              82.5,
+              28.4
+            ],
+            [
+              75.0,
+              28.4
+            ]
+          ]
+        }
+      ]
+    }
+  ],
+  "action_sequences": [
+    {
+      "actions": [
+        {
+          "type": "cluster",
+          "element_ids": [
+            3,
+            4,
+            5,
+            6
+          ],
+          "formation": "grid",
+          "edge": "shorter",
+          "spacing": 0.5,
+          "rows": 2,
+          "cols": 2
+        },
+        {
+          "type": "stack",
+          "element_id": 9,
+          "target_element_id": 0,
+          "side": "left",
+          "target_edge_index": null,
+          "source_edge": "longer",
+          "distance": 0.5,
+          "location": "available_space",
+          "location_ratio": null
+        },
+        {
+          "type": "stack",
+          "element_id": 10,
+          "target_element_id": 0,
+          "side": "top",
+          "target_edge_index": null,
+          "source_edge": "longer",
+          "distance": 0.5,
+          "location": "available_space",
+          "location_ratio": null
+        }
+      ],
+      "rationale": "Conservative strategy: clusters Car Service Areas [3,4,5,6] into a 2x2 grid for improved assembly, stacks Shop (9) against left boundary and Underground Access Point (10) against top boundary per proximity guidance. Minimal targeted changes to address high-weight categories.\",",
+      "priority": "medium"
+    },
+    {
+      "actions": [
+        {
+          "type": "cluster",
+          "element_ids": [
+            3,
+            4,
+            5,
+            6
+          ],
+          "formation": "grid",
+          "edge": "longer",
+          "spacing": 0.5,
+          "rows": 2,
+          "cols": 2
+        }
+      ],
+      "rationale": "Assembly-focused improvement: clusters the four Car Service Area elements into a compact 2x2 grid formation with 0.5m spacing to improve spatial organization and maximize central clearance from the Shop and Underground Service Facilities.",
+      "priority": "medium"
+    },
+    {
+      "actions": [
+        {
+          "type": "cluster",
+          "element_ids": [
+            3,
+            4,
+            5,
+            6
+          ],
+          "formation": "grid",
+          "edge": "shorter",
+          "spacing": 0.0,
+          "rows": 2,
+          "cols": 2
+        },
+        {
+          "type": "stack_group",
+          "element_ids": [
+            11,
+            12,
+            13,
+            14,
+            15,
+            16
+          ],
+          "target_element_id": 0,
+          "side": "bottom",
+          "target_edge_index": null,
+          "source_edge": "any",
+          "distance": 0.0,
+          "spacing": 0.0,
+          "location": "center",
+          "location_ratio": null
+        },
+        {
+          "type": "move",
+          "element_id": 9,
+          "dx": -6.0,
+          "dy": 0.0
+        },
+        {
+          "type": "move",
+          "element_id": 10,
+          "dx": 0.0,
+          "dy": 1.5
+        }
+      ],
+      "rationale": "Space utilization strategy: (1) Cluster Car Service Areas (3-6) into a compact 2\u00d72 grid to replace the loose 1\u00d74 line, (2) Stack all Underground Service Facilities (11-16) directly against the layout bottom boundary with zero spacing, (3) Move Shop (9) 6m left toward the left boundary edge, and (4) Move Underground Access Point (10) 1.5m up to be stacked against the top layout boundary. These consolidations pack scattered elements tighter, freeing the central and lower-left zones.\", \"priority\": \"high\"}",
+      "priority": "medium"
+    },
+    {
+      "actions": [
+        {
+          "type": "stack",
+          "element_id": 9,
+          "target_element_id": 0,
+          "side": "left",
+          "target_edge_index": null,
+          "source_edge": "longer",
+          "distance": 0.5,
+          "location": "available_space",
+          "location_ratio": null
+        },
+        {
+          "type": "stack",
+          "element_id": 10,
+          "target_element_id": 0,
+          "side": "top",
+          "target_edge_index": null,
+          "source_edge": "longer",
+          "distance": 0.5,
+          "location": "available_space",
+          "location_ratio": null
+        }
+      ],
+      "rationale": "Proximity-focused strategy: stacks element 9 (Shop) against the left side of the Layout Polygon and element 10 (Underground Access Point) against the top side, both with a 0.5m distance, to satisfy proximity rules and optimize boundary utilization.",
+      "priority": "medium"
+    },
+    {
+      "actions": [
+        {
+          "type": "stack",
+          "element_id": 10,
+          "target_element_id": 0,
+          "side": "top",
+          "target_edge_index": null,
+          "source_edge": "any",
+          "distance": 0.0,
+          "location": "available_space",
+          "location_ratio": null
+        },
+        {
+          "type": "stack",
+          "element_id": 9,
+          "target_element_id": 0,
+          "side": "top",
+          "target_edge_index": null,
+          "source_edge": "any",
+          "distance": 0.0,
+          "location": "available_space",
+          "location_ratio": null
+        },
+        {
+          "type": "cluster",
+          "element_ids": [
+            3,
+            4,
+            5,
+            6
+          ],
+          "formation": "grid",
+          "edge": "longer",
+          "spacing": 0.5,
+          "rows": 2,
+          "cols": 2
+        }
+      ],
+      "rationale": "Addresses lowest-scoring categories first. Proximity: stacks elements 10 and 9 against the top edge of the Layout Polygon to satisfy stacking rules. Assembly: clusters Car Service Area elements [3, 4, 5, 6] into a 2x2 grid formation to fix the rectangular arrangement violation. Uses group-level operations where applicable.\",\n  \"priority\": \"high\"\n}",
+      "priority": "medium"
+    },
+    {
+      "actions": [
+        {
+          "type": "stack",
+          "element_id": 10,
+          "target_element_id": 0,
+          "side": "top",
+          "target_edge_index": null,
+          "source_edge": "any",
+          "distance": 0.0,
+          "location": "center",
+          "location_ratio": null
+        },
+        {
+          "type": "stack",
+          "element_id": 9,
+          "target_element_id": 0,
+          "side": "left",
+          "target_edge_index": null,
+          "source_edge": "longer",
+          "distance": 0.0,
+          "location": "center",
+          "location_ratio": null
+        },
+        {
+          "type": "cluster",
+          "element_ids": [
+            3,
+            4,
+            5,
+            6
+          ],
+          "formation": "grid",
+          "edge": "longer",
+          "spacing": 0.5,
+          "rows": 2,
+          "cols": 2
+        }
+      ],
+      "rationale": "Addresses proximity violations (score 0.8) by radically relocating Underground Access Point (10) and Shop (9) directly against the Layout Polygon boundaries. Resolves assembly violation (score 0.9) by reorganizing the linear Car Service Area cluster [3,4,5,6] into a compact 2x2 grid formation, eliminating the suboptimal single-line arrangement and maximizing layout density.",
+      "priority": "high"
+    }
+  ],
+  "winning_candidate_idx": 5,
+  "selected_strategies": [
+    "conservative",
+    "assembly_only",
+    "space_utilization",
+    "proximity_only",
+    "macro_spatial",
+    "aggressive"
+  ],
+  "candidate_scores": [
+    0.97,
+    0.94,
+    0.38,
+    0.9550000000000001,
+    0.97,
+    1.0
+  ],
+  "best_layout": {
+    "elements": [
+      {
+        "id": 0,
+        "class": "Layout Polygon",
+        "polygon": [
+          [
+            16.6,
+            29.5
+          ],
+          [
+            16.3,
+            16.8
+          ],
+          [
+            39.2,
+            16.9
+          ],
+          [
+            88.8,
+            15.4
+          ],
+          [
+            88.9,
+            18.4
+          ],
+          [
+            86.8,
+            39.4
+          ],
+          [
+            83.8,
+            51.6
+          ],
+          [
+            34.2,
+            51.6
+          ],
+          [
+            27.6,
+            48.5
+          ],
+          [
+            24.4,
+            45.5
+          ],
+          [
+            22.1,
+            42.4
+          ]
+        ]
+      },
+      {
+        "id": 1,
+        "class": "Entrance",
+        "polygon": [
+          [
+            71.6,
+            16.99
+          ],
+          [
+            71.0,
+            16.19
+          ],
+          [
+            86.0,
+            15.59
+          ],
+          [
+            85.0,
+            16.29
+          ]
+        ]
+      },
+      {
+        "id": 2,
+        "class": "Exit",
+        "polygon": [
+          [
+            29.0,
+            17.5
+          ],
+          [
+            28.5,
+            17.0
+          ],
+          [
+            39.1,
+            17.0
+          ],
+          [
+            38.5,
+            17.4
+          ]
+        ]
+      },
+      {
+        "id": 3,
+        "class": "Car Service Area",
+        "polygon": [
+          [
+            50.95,
+            29.550000000000008
+          ],
+          [
+            56.550000000000004,
+            29.550000000000008
+          ],
+          [
+            56.550000000000004,
+            36.150000000000006
+          ],
+          [
+            50.95,
+            36.150000000000006
+          ]
+        ],
+        "bbox": {
+          "min_x": 50.95,
+          "min_y": 29.550000000000008,
+          "max_x": 56.550000000000004,
+          "max_y": 36.150000000000006
+        }
+      },
+      {
+        "id": 4,
+        "class": "Car Service Area",
+        "polygon": [
+          [
+            50.95,
+            22.450000000000003
+          ],
+          [
+            56.550000000000004,
+            22.450000000000003
+          ],
+          [
+            56.550000000000004,
+            29.050000000000004
+          ],
+          [
+            50.95,
+            29.050000000000004
+          ]
+        ],
+        "bbox": {
+          "min_x": 50.95,
+          "min_y": 22.450000000000003,
+          "max_x": 56.550000000000004,
+          "max_y": 29.050000000000004
+        }
+      },
+      {
+        "id": 5,
+        "class": "Car Service Area",
+        "polygon": [
+          [
+            57.05,
+            29.550000000000008
+          ],
+          [
+            62.65,
+            29.550000000000008
+          ],
+          [
+            62.65,
+            36.150000000000006
+          ],
+          [
+            57.05,
+            36.150000000000006
+          ]
+        ],
+        "bbox": {
+          "min_x": 57.05,
+          "min_y": 29.550000000000008,
+          "max_x": 62.65,
+          "max_y": 36.150000000000006
+        }
+      },
+      {
+        "id": 6,
+        "class": "Car Service Area",
+        "polygon": [
+          [
+            57.05,
+            22.450000000000003
+          ],
+          [
+            62.64999999999999,
+            22.450000000000003
+          ],
+          [
+            62.64999999999999,
+            29.050000000000004
+          ],
+          [
+            57.05,
+            29.050000000000004
+          ]
+        ],
+        "bbox": {
+          "min_x": 57.05,
+          "min_y": 22.450000000000003,
+          "max_x": 62.64999999999999,
+          "max_y": 29.050000000000004
+        }
+      },
+      {
+        "id": 7,
+        "class": "EV Service Area",
+        "polygon": [
+          [
+            80.35714285714286,
+            45.199999999999996
+          ],
+          [
+            83.15714285714284,
+            45.199999999999996
+          ],
+          [
+            83.15714285714284,
+            51.099999999999994
+          ],
+          [
+            80.35714285714286,
+            51.099999999999994
+          ]
+        ],
+        "bbox": {
+          "min_x": 80.35714285714286,
+          "min_y": 45.199999999999996,
+          "max_x": 83.15714285714284,
+          "max_y": 51.099999999999994
+        }
+      },
+      {
+        "id": 8,
+        "class": "EV Service Area",
+        "polygon": [
+          [
+            77.35714285714286,
+            45.199999999999996
+          ],
+          [
+            80.15714285714284,
+            45.199999999999996
+          ],
+          [
+            80.15714285714284,
+            51.099999999999994
+          ],
+          [
+            77.35714285714286,
+            51.099999999999994
+          ]
+        ],
+        "bbox": {
+          "min_x": 77.35714285714286,
+          "min_y": 45.199999999999996,
+          "max_x": 80.15714285714284,
+          "max_y": 51.099999999999994
+        }
+      },
+      {
+        "id": 9,
+        "class": "Shop",
+        "polygon": [
+          [
+            16.320114973098665,
+            17.65153386117666
+          ],
+          [
+            24.717772348756125,
+            17.45316400190916
+          ],
+          [
+            24.977542402558807,
+            28.450096279555837
+          ],
+          [
+            16.57988502690134,
+            28.648466138823338
+          ]
+        ],
+        "bbox": {
+          "min_x": 16.320114973098665,
+          "min_y": 17.45316400190916,
+          "max_x": 24.977542402558807,
+          "max_y": 28.648466138823338
+        },
+        "rotation_deg": 1.3531919537796995
+      },
+      {
+        "id": 10,
+        "class": "Underground Access Point",
+        "polygon": [
+          [
+            74.86842105263159,
+            48.699999999999996
+          ],
+          [
+            77.06842105263158,
+            48.699999999999996
+          ],
+          [
+            77.06842105263158,
+            51.099999999999994
+          ],
+          [
+            74.86842105263159,
+            51.099999999999994
+          ]
+        ],
+        "bbox": {
+          "min_x": 74.86842105263159,
+          "min_y": 48.699999999999996,
+          "max_x": 77.06842105263158,
+          "max_y": 51.099999999999994
+        }
+      },
+      {
+        "id": 11,
+        "class": "Underground Service Facility",
+        "polygon": [
+          [
+            35.0,
+            26.0
+          ],
+          [
+            42.5,
+            26.0
+          ],
+          [
+            42.5,
+            28.4
+          ],
+          [
+            35.0,
+            28.4
+          ]
+        ]
+      },
+      {
+        "id": 12,
+        "class": "Underground Service Facility",
+        "polygon": [
+          [
+            43.0,
+            26.0
+          ],
+          [
+            50.5,
+            26.0
+          ],
+          [
+            50.5,
+            28.4
+          ],
+          [
+            43.0,
+            28.4
+          ]
+        ]
+      },
+      {
+        "id": 13,
+        "class": "Underground Service Facility",
+        "polygon": [
+          [
+            51.0,
+            26.0
+          ],
+          [
+            58.5,
+            26.0
+          ],
+          [
+            58.5,
+            28.4
+          ],
+          [
+            51.0,
+            28.4
+          ]
+        ]
+      },
+      {
+        "id": 14,
+        "class": "Underground Service Facility",
+        "polygon": [
+          [
+            59.0,
+            26.0
+          ],
+          [
+            66.5,
+            26.0
+          ],
+          [
+            66.5,
+            28.4
+          ],
+          [
+            59.0,
+            28.4
+          ]
+        ]
+      },
+      {
+        "id": 15,
+        "class": "Underground Service Facility",
+        "polygon": [
+          [
+            67.0,
+            26.0
+          ],
+          [
+            74.5,
+            26.0
+          ],
+          [
+            74.5,
+            28.4
+          ],
+          [
+            67.0,
+            28.4
+          ]
+        ]
+      },
+      {
+        "id": 16,
+        "class": "Underground Service Facility",
+        "polygon": [
+          [
+            75.0,
+            26.0
+          ],
+          [
+            82.5,
+            26.0
+          ],
+          [
+            82.5,
+            28.4
+          ],
+          [
+            75.0,
+            28.4
+          ]
+        ]
+      }
+    ]
+  },
+  "best_score": 1.0,
+  "best_layout_iteration": 2,
+  "restored_from_iteration": null,
+  "is_compliant": true,
+  "should_restore": false,
+  "exit_reason": "compliant",
+  "history": [
+    {
+      "summary": {
+        "iteration": 0,
+        "score_before": 0.0,
+        "score_after": 0.335,
+        "score_delta": 0.335,
+        "is_regression": false,
+        "restored_from_iteration": null,
+        "planner_actions": {
+          "hard_constraints": [],
+          "assembly": [],
+          "proximity": [],
+          "orientation": [],
+          "flow": []
+        },
+        "winning_sequence": [],
+        "category_deltas": {
+          "hard_constraints": {
+            "score_before": 0.0,
+            "score_after": 1.0,
+            "delta": 1.0,
+            "note": "This is the first iteration. All hard constraints are satisfied, indicating the layout meets all fundamental feasibility and boundary requirements without violation."
+          },
+          "assembly": {
+            "score_before": 0.0,
+            "score_after": 0.9,
+            "delta": 0.9,
+            "note": "This is the first iteration. The Car Service Area elements (IDs 3, 4, 5, 6) are arranged in a single horizontal line (1x4) rather than the required rectangular formation, resulting in a violation of the geometric assembly requirement."
+          },
+          "proximity": {
+            "score_before": 0.0,
+            "score_after": 0.5000000000000001,
+            "delta": 0.5,
+            "note": "This is the first iteration. Multiple stacking and clearance violations exist: Underground Access Point (ID 10) is 33.10m from the Layout Polygon, failing the 20m proximity and edge-stacking requirement; EV Service Areas (IDs 7 and 8) fail to stack against either the Layout Polygon or the Shop; Shop (ID 9) is not placed proximally adjacent to or stacked against any Layout Polygon edge; and EV Service Area (ID 7) violates the 3m outward maneuvering clearance from its exit edge relative to the Shop."
+          },
+          "orientation": {
+            "score_before": 0.0,
+            "score_after": 1.0,
+            "delta": 1.0,
+            "note": "This is the first iteration. All orientation rules are satisfied, meaning the angular alignment of elements relative to each other and the layout boundaries is correct."
+          },
+          "flow": {
+            "score_before": 0.0,
+            "score_after": 0.1,
+            "delta": 0.1,
+            "note": "This is the first iteration. The layout suffers from severe connectivity failures, with 9 out of 10 routes blocked. Specifically, Car Service Areas (IDs 3, 4, 5, 6) are unreachable due to narrow or blocked corridors, and EV Service Area (ID 7) is isolated by a barrier formed by the Shop (ID 9)."
+          }
+        },
+        "selected_strategies": [],
+        "winning_strategy": null,
+        "candidate_scores": [
+          0.335
+        ],
+        "grounding_counts": {
+          "hard_constraints": {
+            "visual": 0,
+            "worker": 0,
+            "history": 0,
+            "layout": 0
+          },
+          "assembly": {
+            "visual": 0,
+            "worker": 0,
+            "history": 0,
+            "layout": 0
+          },
+          "proximity": {
+            "visual": 0,
+            "worker": 0,
+            "history": 0,
+            "layout": 0
+          },
+          "orientation": {
+            "visual": 0,
+            "worker": 0,
+            "history": 0,
+            "layout": 0
+          },
+          "flow": {
+            "visual": 0,
+            "worker": 0,
+            "history": 0,
+            "layout": 0
+          }
+        }
+      },
+      "layout_snapshot": {
+        "elements": [
+          {
+            "id": 0,
+            "class": "Layout Polygon",
+            "polygon": [
+              [
+                16.6,
+                29.5
+              ],
+              [
+                16.3,
+                16.8
+              ],
+              [
+                39.2,
+                16.9
+              ],
+              [
+                88.8,
+                15.4
+              ],
+              [
+                88.9,
+                18.4
+              ],
+              [
+                86.8,
+                39.4
+              ],
+              [
+                83.8,
+                51.6
+              ],
+              [
+                34.2,
+                51.6
+              ],
+              [
+                27.6,
+                48.5
+              ],
+              [
+                24.4,
+                45.5
+              ],
+              [
+                22.1,
+                42.4
+              ]
+            ]
+          },
+          {
+            "id": 1,
+            "class": "Entrance",
+            "polygon": [
+              [
+                71.6,
+                16.99
+              ],
+              [
+                71.0,
+                16.19
+              ],
+              [
+                86.0,
+                15.59
+              ],
+              [
+                85.0,
+                16.29
+              ]
+            ]
+          },
+          {
+            "id": 2,
+            "class": "Exit",
+            "polygon": [
+              [
+                29.0,
+                17.5
+              ],
+              [
+                28.5,
+                17.0
+              ],
+              [
+                39.1,
+                17.0
+              ],
+              [
+                38.5,
+                17.4
+              ]
+            ]
+          },
+          {
+            "id": 3,
+            "class": "Car Service Area",
+            "polygon": [
+              [
+                45.0,
+                30.0
+              ],
+              [
+                50.6,
+                30.0
+              ],
+              [
+                50.6,
+                36.6
+              ],
+              [
+                45.0,
+                36.6
+              ]
+            ]
+          },
+          {
+            "id": 4,
+            "class": "Car Service Area",
+            "polygon": [
+              [
+                51.0,
+                30.0
+              ],
+              [
+                56.6,
+                30.0
+              ],
+              [
+                56.6,
+                36.6
+              ],
+              [
+                51.0,
+                36.6
+              ]
+            ]
+          },
+          {
+            "id": 5,
+            "class": "Car Service Area",
+            "polygon": [
+              [
+                57.0,
+                30.0
+              ],
+              [
+                62.6,
+                30.0
+              ],
+              [
+                62.6,
+                36.6
+              ],
+              [
+                57.0,
+                36.6
+              ]
+            ]
+          },
+          {
+            "id": 6,
+            "class": "Car Service Area",
+            "polygon": [
+              [
+                63.0,
+                30.0
+              ],
+              [
+                68.6,
+                30.0
+              ],
+              [
+                68.6,
+                36.6
+              ],
+              [
+                63.0,
+                36.6
+              ]
+            ]
+          },
+          {
+            "id": 7,
+            "class": "EV Service Area",
+            "polygon": [
+              [
+                45.0,
+                40.0
+              ],
+              [
+                47.8,
+                40.0
+              ],
+              [
+                47.8,
+                45.9
+              ],
+              [
+                45.0,
+                45.9
+              ]
+            ]
+          },
+          {
+            "id": 8,
+            "class": "EV Service Area",
+            "polygon": [
+              [
+                48.2,
+                40.0
+              ],
+              [
+                51.0,
+                40.0
+              ],
+              [
+                51.0,
+                45.9
+              ],
+              [
+                48.2,
+                45.9
+              ]
+            ]
+          },
+          {
+            "id": 9,
+            "class": "Shop",
+            "polygon": [
+              [
+                35.0,
+                30.0
+              ],
+              [
+                43.4,
+                30.0
+              ],
+              [
+                43.4,
+                41.0
+              ],
+              [
+                35.0,
+                41.0
+              ]
+            ]
+          },
+          {
+            "id": 10,
+            "class": "Underground Access Point",
+            "polygon": [
+              [
+                45.0,
+                46.5
+              ],
+              [
+                47.2,
+                46.5
+              ],
+              [
+                47.2,
+                48.9
+              ],
+              [
+                45.0,
+                48.9
+              ]
+            ]
+          },
+          {
+            "id": 11,
+            "class": "Underground Service Facility",
+            "polygon": [
+              [
+                35.0,
+                26.0
+              ],
+              [
+                42.5,
+                26.0
+              ],
+              [
+                42.5,
+                28.4
+              ],
+              [
+                35.0,
+                28.4
+              ]
+            ]
+          },
+          {
+            "id": 12,
+            "class": "Underground Service Facility",
+            "polygon": [
+              [
+                43.0,
+                26.0
+              ],
+              [
+                50.5,
+                26.0
+              ],
+              [
+                50.5,
+                28.4
+              ],
+              [
+                43.0,
+                28.4
+              ]
+            ]
+          },
+          {
+            "id": 13,
+            "class": "Underground Service Facility",
+            "polygon": [
+              [
+                51.0,
+                26.0
+              ],
+              [
+                58.5,
+                26.0
+              ],
+              [
+                58.5,
+                28.4
+              ],
+              [
+                51.0,
+                28.4
+              ]
+            ]
+          },
+          {
+            "id": 14,
+            "class": "Underground Service Facility",
+            "polygon": [
+              [
+                59.0,
+                26.0
+              ],
+              [
+                66.5,
+                26.0
+              ],
+              [
+                66.5,
+                28.4
+              ],
+              [
+                59.0,
+                28.4
+              ]
+            ]
+          },
+          {
+            "id": 15,
+            "class": "Underground Service Facility",
+            "polygon": [
+              [
+                67.0,
+                26.0
+              ],
+              [
+                74.5,
+                26.0
+              ],
+              [
+                74.5,
+                28.4
+              ],
+              [
+                67.0,
+                28.4
+              ]
+            ]
+          },
+          {
+            "id": 16,
+            "class": "Underground Service Facility",
+            "polygon": [
+              [
+                75.0,
+                26.0
+              ],
+              [
+                82.5,
+                26.0
+              ],
+              [
+                82.5,
+                28.4
+              ],
+              [
+                75.0,
+                28.4
+              ]
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "summary": {
+        "iteration": 1,
+        "score_before": 0.335,
+        "score_after": 0.925,
+        "score_delta": 0.59,
+        "is_regression": false,
+        "restored_from_iteration": null,
+        "planner_actions": {
+          "hard_constraints": [],
+          "assembly": [
+            "Arrange Car Service Area into 2x2 grid"
+          ],
+          "proximity": [
+            "Stack boundary elements against Layout Polygon"
+          ],
+          "orientation": [],
+          "flow": [
+            "Widen approach corridor for Car Service Area",
+            "Resolve EV Service Area isolation"
+          ]
+        },
+        "winning_sequence": [
+          "type='stack' element_id=9 target_element_id=0 side='left' target_edge_index=None source_edge='longer' distance=0.5 location='available_space' location_ratio=None",
+          "type='stack_group' element_ids=[7, 8] target_element_id=0 side='top' target_edge_index=None source_edge='shorter' distance=0.5 spacing=0.2 location='available_space' location_ratio=None",
+          "type='stack' element_id=10 target_element_id=0 side='top' target_edge_index=None source_edge='shorter' distance=0.5 location='available_space' location_ratio=None",
+          "type='move_group' element_ids=[3, 4, 5, 6] dx=0.0 dy=-4.0"
+        ],
+        "category_deltas": {
+          "hard_constraints": {
+            "score_before": 1.0,
+            "score_after": 1.0,
+            "delta": 0.0,
+            "note": "No change. Hard constraints remained fully compliant in both iterations with a score of 1.0."
+          },
+          "assembly": {
+            "score_before": 0.9,
+            "score_after": 0.9,
+            "delta": 0.0,
+            "note": "No change. The Car Service Area elements [3, 4, 5, 6] failed to form the required rectangular arrangement in both iterations, persisting as a single-line 1x4 horizontal orientation."
+          },
+          "proximity": {
+            "score_before": 0.5000000000000001,
+            "score_after": 0.8,
+            "delta": 0.3,
+            "note": "Improved significantly. Underground Access Point (ID: 10) moved closer to the Layout Polygon boundary, reducing the distance from 33.10m to 6.75m, resolving the previous R1 violation, though it remains non-compliant with the stacking requirement. EV Service Areas (IDs 7 and 8) and their associated clearance violations with Shop (ID: 9) were resolved. Shop (ID: 9) remains non-compliant with the R14 requirement to stack against the Layout Polygon."
+          },
+          "orientation": {
+            "score_before": 1.0,
+            "score_after": 1.0,
+            "delta": 0.0,
+            "note": "No change. Orientation rules remained fully compliant in both iterations with a score of 1.0."
+          },
+          "flow": {
+            "score_before": 0.1,
+            "score_after": 1.0,
+            "delta": 0.9,
+            "note": "Major improvement. All 10 routes became reachable, increasing the score from 0.1 to 1.0. Previously blocked Car Service Areas (IDs 3-6) and EV Service Area (ID 7) are now accessible, indicating that the barriers and narrow corridors causing blockages were cleared."
+          }
+        },
+        "selected_strategies": [
+          "assembly_only",
+          "conservative",
+          "proximity_only",
+          "space_utilization",
+          "aggressive",
+          "macro_spatial"
+        ],
+        "winning_strategy": "conservative",
+        "candidate_scores": [
+          0.8200000000000001,
+          0.925,
+          0.425,
+          0.335,
+          0.41000000000000003,
+          0.425
+        ],
+        "grounding_counts": {
+          "hard_constraints": {
+            "visual": 0,
+            "worker": 0,
+            "history": 0,
+            "layout": 0
+          },
+          "assembly": {
+            "visual": 0,
+            "worker": 0,
+            "history": 0,
+            "layout": 1
+          },
+          "proximity": {
+            "visual": 0,
+            "worker": 1,
+            "history": 0,
+            "layout": 0
+          },
+          "orientation": {
+            "visual": 0,
+            "worker": 0,
+            "history": 0,
+            "layout": 0
+          },
+          "flow": {
+            "visual": 2,
+            "worker": 0,
+            "history": 0,
+            "layout": 0
+          }
+        }
+      },
+      "layout_snapshot": {
+        "elements": [
+          {
+            "id": 0,
+            "class": "Layout Polygon",
+            "polygon": [
+              [
+                16.6,
+                29.5
+              ],
+              [
+                16.3,
+                16.8
+              ],
+              [
+                39.2,
+                16.9
+              ],
+              [
+                88.8,
+                15.4
+              ],
+              [
+                88.9,
+                18.4
+              ],
+              [
+                86.8,
+                39.4
+              ],
+              [
+                83.8,
+                51.6
+              ],
+              [
+                34.2,
+                51.6
+              ],
+              [
+                27.6,
+                48.5
+              ],
+              [
+                24.4,
+                45.5
+              ],
+              [
+                22.1,
+                42.4
+              ]
+            ]
+          },
+          {
+            "id": 1,
+            "class": "Entrance",
+            "polygon": [
+              [
+                71.6,
+                16.99
+              ],
+              [
+                71.0,
+                16.19
+              ],
+              [
+                86.0,
+                15.59
+              ],
+              [
+                85.0,
+                16.29
+              ]
+            ]
+          },
+          {
+            "id": 2,
+            "class": "Exit",
+            "polygon": [
+              [
+                29.0,
+                17.5
+              ],
+              [
+                28.5,
+                17.0
+              ],
+              [
+                39.1,
+                17.0
+              ],
+              [
+                38.5,
+                17.4
+              ]
+            ]
+          },
+          {
+            "id": 3,
+            "class": "Car Service Area",
+            "polygon": [
+              [
+                45.0,
+                26.0
+              ],
+              [
+                50.6,
+                26.0
+              ],
+              [
+                50.6,
+                32.6
+              ],
+              [
+                45.0,
+                32.6
+              ]
+            ],
+            "bbox": {
+              "min_x": 45.0,
+              "min_y": 26.0,
+              "max_x": 50.6,
+              "max_y": 32.6
+            }
+          },
+          {
+            "id": 4,
+            "class": "Car Service Area",
+            "polygon": [
+              [
+                51.0,
+                26.0
+              ],
+              [
+                56.6,
+                26.0
+              ],
+              [
+                56.6,
+                32.6
+              ],
+              [
+                51.0,
+                32.6
+              ]
+            ],
+            "bbox": {
+              "min_x": 51.0,
+              "min_y": 26.0,
+              "max_x": 56.6,
+              "max_y": 32.6
+            }
+          },
+          {
+            "id": 5,
+            "class": "Car Service Area",
+            "polygon": [
+              [
+                57.0,
+                26.0
+              ],
+              [
+                62.6,
+                26.0
+              ],
+              [
+                62.6,
+                32.6
+              ],
+              [
+                57.0,
+                32.6
+              ]
+            ],
+            "bbox": {
+              "min_x": 57.0,
+              "min_y": 26.0,
+              "max_x": 62.6,
+              "max_y": 32.6
+            }
+          },
+          {
+            "id": 6,
+            "class": "Car Service Area",
+            "polygon": [
+              [
+                63.0,
+                26.0
+              ],
+              [
+                68.6,
+                26.0
+              ],
+              [
+                68.6,
+                32.6
+              ],
+              [
+                63.0,
+                32.6
+              ]
+            ],
+            "bbox": {
+              "min_x": 63.0,
+              "min_y": 26.0,
+              "max_x": 68.6,
+              "max_y": 32.6
+            }
+          },
+          {
+            "id": 7,
+            "class": "EV Service Area",
+            "polygon": [
+              [
+                80.35714285714286,
+                45.199999999999996
+              ],
+              [
+                83.15714285714284,
+                45.199999999999996
+              ],
+              [
+                83.15714285714284,
+                51.099999999999994
+              ],
+              [
+                80.35714285714286,
+                51.099999999999994
+              ]
+            ],
+            "bbox": {
+              "min_x": 80.35714285714286,
+              "min_y": 45.199999999999996,
+              "max_x": 83.15714285714284,
+              "max_y": 51.099999999999994
+            }
+          },
+          {
+            "id": 8,
+            "class": "EV Service Area",
+            "polygon": [
+              [
+                77.35714285714286,
+                45.199999999999996
+              ],
+              [
+                80.15714285714284,
+                45.199999999999996
+              ],
+              [
+                80.15714285714284,
+                51.099999999999994
+              ],
+              [
+                77.35714285714286,
+                51.099999999999994
+              ]
+            ],
+            "bbox": {
+              "min_x": 77.35714285714286,
+              "min_y": 45.199999999999996,
+              "max_x": 80.15714285714284,
+              "max_y": 51.099999999999994
+            }
+          },
+          {
+            "id": 9,
+            "class": "Shop",
+            "polygon": [
+              [
+                34.87128628526993,
+                30.10071879081041
+              ],
+              [
+                43.26894366092739,
+                29.90234893154291
+              ],
+              [
+                43.528713714730074,
+                40.89928120918959
+              ],
+              [
+                35.13105633907261,
+                41.09765106845709
+              ]
+            ],
+            "bbox": {
+              "min_x": 34.87128628526993,
+              "min_y": 29.90234893154291,
+              "max_x": 43.528713714730074,
+              "max_y": 41.09765106845709
+            },
+            "rotation_deg": 1.3531919537796995
+          },
+          {
+            "id": 10,
+            "class": "Underground Access Point",
+            "polygon": [
+              [
+                74.86842105263159,
+                48.699999999999996
+              ],
+              [
+                77.06842105263158,
+                48.699999999999996
+              ],
+              [
+                77.06842105263158,
+                51.099999999999994
+              ],
+              [
+                74.86842105263159,
+                51.099999999999994
+              ]
+            ],
+            "bbox": {
+              "min_x": 74.86842105263159,
+              "min_y": 48.699999999999996,
+              "max_x": 77.06842105263158,
+              "max_y": 51.099999999999994
+            }
+          },
+          {
+            "id": 11,
+            "class": "Underground Service Facility",
+            "polygon": [
+              [
+                35.0,
+                26.0
+              ],
+              [
+                42.5,
+                26.0
+              ],
+              [
+                42.5,
+                28.4
+              ],
+              [
+                35.0,
+                28.4
+              ]
+            ]
+          },
+          {
+            "id": 12,
+            "class": "Underground Service Facility",
+            "polygon": [
+              [
+                43.0,
+                26.0
+              ],
+              [
+                50.5,
+                26.0
+              ],
+              [
+                50.5,
+                28.4
+              ],
+              [
+                43.0,
+                28.4
+              ]
+            ]
+          },
+          {
+            "id": 13,
+            "class": "Underground Service Facility",
+            "polygon": [
+              [
+                51.0,
+                26.0
+              ],
+              [
+                58.5,
+                26.0
+              ],
+              [
+                58.5,
+                28.4
+              ],
+              [
+                51.0,
+                28.4
+              ]
+            ]
+          },
+          {
+            "id": 14,
+            "class": "Underground Service Facility",
+            "polygon": [
+              [
+                59.0,
+                26.0
+              ],
+              [
+                66.5,
+                26.0
+              ],
+              [
+                66.5,
+                28.4
+              ],
+              [
+                59.0,
+                28.4
+              ]
+            ]
+          },
+          {
+            "id": 15,
+            "class": "Underground Service Facility",
+            "polygon": [
+              [
+                67.0,
+                26.0
+              ],
+              [
+                74.5,
+                26.0
+              ],
+              [
+                74.5,
+                28.4
+              ],
+              [
+                67.0,
+                28.4
+              ]
+            ]
+          },
+          {
+            "id": 16,
+            "class": "Underground Service Facility",
+            "polygon": [
+              [
+                75.0,
+                26.0
+              ],
+              [
+                82.5,
+                26.0
+              ],
+              [
+                82.5,
+                28.4
+              ],
+              [
+                75.0,
+                28.4
+              ]
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "summary": {
+        "iteration": 2,
+        "score_before": 0.925,
+        "score_after": 1.0,
+        "score_delta": 0.075,
+        "is_regression": false,
+        "restored_from_iteration": null,
+        "planner_actions": {
+          "hard_constraints": [],
+          "assembly": [
+            "Re-cluster Car Service Areas into a 2x2 grid"
+          ],
+          "proximity": [
+            "Stack boundary elements (Shop and USF) against Layout Polygon"
+          ],
+          "orientation": [],
+          "flow": []
+        },
+        "winning_sequence": [
+          "type='stack' element_id=10 target_element_id=0 side='top' target_edge_index=None source_edge='any' distance=0.0 location='center' location_ratio=None",
+          "type='stack' element_id=9 target_element_id=0 side='left' target_edge_index=None source_edge='longer' distance=0.0 location='center' location_ratio=None",
+          "type='cluster' element_ids=[3, 4, 5, 6] formation='grid' edge='longer' spacing=0.5 rows=2 cols=2"
+        ],
+        "category_deltas": {
+          "hard_constraints": {
+            "score_before": 1.0,
+            "score_after": 1.0,
+            "delta": 0.0,
+            "note": "No change. Hard constraints remain fully compliant with a score of 1.0000, indicating all structural requirements are satisfied in both iterations."
+          },
+          "assembly": {
+            "score_before": 0.9,
+            "score_after": 1.0,
+            "delta": 0.1,
+            "note": "Resolved violation. The Car Service Area elements [3, 4, 5, 6] have been rearranged from a non-compliant single-line horizontal orientation to the required rectangular arrangement, increasing the score from 0.9000 to 1.0000."
+          },
+          "proximity": {
+            "score_before": 0.8,
+            "score_after": 1.0,
+            "delta": 0.2,
+            "note": "Resolved violations. Element 10 (Underground Access Point) has been moved to stack against the Layout Polygon edge (previously 6.75m away), and Element 9 (Shop) has been repositioned to satisfy the adjacency/stacking requirement against the Layout Polygon edge. The score increased from 0.8000 to 1.0000."
+          },
+          "orientation": {
+            "score_before": 1.0,
+            "score_after": 1.0,
+            "delta": 0.0,
+            "note": "No change. Orientation rules remained fully compliant with a score of 1.0000 in both iterations."
+          },
+          "flow": {
+            "score_before": 1.0,
+            "score_after": 1.0,
+            "delta": 0.0,
+            "note": "Maintained compliance with route accessibility (10 routes reachable), but path efficiency decreased. The average route length increased from 78.7m to 86.8m, maximum length increased from 113.8m to 124.5m, and total sharp turns increased from 30 to 38, although the binary compliance score remained at 1.0000."
+          }
+        },
+        "selected_strategies": [
+          "conservative",
+          "assembly_only",
+          "space_utilization",
+          "proximity_only",
+          "macro_spatial",
+          "aggressive"
+        ],
+        "winning_strategy": "aggressive",
+        "candidate_scores": [
+          0.97,
+          0.94,
+          0.38,
+          0.9550000000000001,
+          0.97,
+          1.0
+        ],
+        "grounding_counts": {
+          "hard_constraints": {
+            "visual": 0,
+            "worker": 0,
+            "history": 0,
+            "layout": 0
+          },
+          "assembly": {
+            "visual": 1,
+            "worker": 0,
+            "history": 0,
+            "layout": 0
+          },
+          "proximity": {
+            "visual": 1,
+            "worker": 0,
+            "history": 0,
+            "layout": 0
+          },
+          "orientation": {
+            "visual": 0,
+            "worker": 0,
+            "history": 0,
+            "layout": 0
+          },
+          "flow": {
+            "visual": 0,
+            "worker": 0,
+            "history": 0,
+            "layout": 0
+          }
+        }
+      },
+      "layout_snapshot": {
+        "elements": [
+          {
+            "id": 0,
+            "class": "Layout Polygon",
+            "polygon": [
+              [
+                16.6,
+                29.5
+              ],
+              [
+                16.3,
+                16.8
+              ],
+              [
+                39.2,
+                16.9
+              ],
+              [
+                88.8,
+                15.4
+              ],
+              [
+                88.9,
+                18.4
+              ],
+              [
+                86.8,
+                39.4
+              ],
+              [
+                83.8,
+                51.6
+              ],
+              [
+                34.2,
+                51.6
+              ],
+              [
+                27.6,
+                48.5
+              ],
+              [
+                24.4,
+                45.5
+              ],
+              [
+                22.1,
+                42.4
+              ]
+            ]
+          },
+          {
+            "id": 1,
+            "class": "Entrance",
+            "polygon": [
+              [
+                71.6,
+                16.99
+              ],
+              [
+                71.0,
+                16.19
+              ],
+              [
+                86.0,
+                15.59
+              ],
+              [
+                85.0,
+                16.29
+              ]
+            ]
+          },
+          {
+            "id": 2,
+            "class": "Exit",
+            "polygon": [
+              [
+                29.0,
+                17.5
+              ],
+              [
+                28.5,
+                17.0
+              ],
+              [
+                39.1,
+                17.0
+              ],
+              [
+                38.5,
+                17.4
+              ]
+            ]
+          },
+          {
+            "id": 3,
+            "class": "Car Service Area",
+            "polygon": [
+              [
+                50.95,
+                29.550000000000008
+              ],
+              [
+                56.550000000000004,
+                29.550000000000008
+              ],
+              [
+                56.550000000000004,
+                36.150000000000006
+              ],
+              [
+                50.95,
+                36.150000000000006
+              ]
+            ],
+            "bbox": {
+              "min_x": 50.95,
+              "min_y": 29.550000000000008,
+              "max_x": 56.550000000000004,
+              "max_y": 36.150000000000006
+            }
+          },
+          {
+            "id": 4,
+            "class": "Car Service Area",
+            "polygon": [
+              [
+                50.95,
+                22.450000000000003
+              ],
+              [
+                56.550000000000004,
+                22.450000000000003
+              ],
+              [
+                56.550000000000004,
+                29.050000000000004
+              ],
+              [
+                50.95,
+                29.050000000000004
+              ]
+            ],
+            "bbox": {
+              "min_x": 50.95,
+              "min_y": 22.450000000000003,
+              "max_x": 56.550000000000004,
+              "max_y": 29.050000000000004
+            }
+          },
+          {
+            "id": 5,
+            "class": "Car Service Area",
+            "polygon": [
+              [
+                57.05,
+                29.550000000000008
+              ],
+              [
+                62.65,
+                29.550000000000008
+              ],
+              [
+                62.65,
+                36.150000000000006
+              ],
+              [
+                57.05,
+                36.150000000000006
+              ]
+            ],
+            "bbox": {
+              "min_x": 57.05,
+              "min_y": 29.550000000000008,
+              "max_x": 62.65,
+              "max_y": 36.150000000000006
+            }
+          },
+          {
+            "id": 6,
+            "class": "Car Service Area",
+            "polygon": [
+              [
+                57.05,
+                22.450000000000003
+              ],
+              [
+                62.64999999999999,
+                22.450000000000003
+              ],
+              [
+                62.64999999999999,
+                29.050000000000004
+              ],
+              [
+                57.05,
+                29.050000000000004
+              ]
+            ],
+            "bbox": {
+              "min_x": 57.05,
+              "min_y": 22.450000000000003,
+              "max_x": 62.64999999999999,
+              "max_y": 29.050000000000004
+            }
+          },
+          {
+            "id": 7,
+            "class": "EV Service Area",
+            "polygon": [
+              [
+                80.35714285714286,
+                45.199999999999996
+              ],
+              [
+                83.15714285714284,
+                45.199999999999996
+              ],
+              [
+                83.15714285714284,
+                51.099999999999994
+              ],
+              [
+                80.35714285714286,
+                51.099999999999994
+              ]
+            ],
+            "bbox": {
+              "min_x": 80.35714285714286,
+              "min_y": 45.199999999999996,
+              "max_x": 83.15714285714284,
+              "max_y": 51.099999999999994
+            }
+          },
+          {
+            "id": 8,
+            "class": "EV Service Area",
+            "polygon": [
+              [
+                77.35714285714286,
+                45.199999999999996
+              ],
+              [
+                80.15714285714284,
+                45.199999999999996
+              ],
+              [
+                80.15714285714284,
+                51.099999999999994
+              ],
+              [
+                77.35714285714286,
+                51.099999999999994
+              ]
+            ],
+            "bbox": {
+              "min_x": 77.35714285714286,
+              "min_y": 45.199999999999996,
+              "max_x": 80.15714285714284,
+              "max_y": 51.099999999999994
+            }
+          },
+          {
+            "id": 9,
+            "class": "Shop",
+            "polygon": [
+              [
+                16.320114973098665,
+                17.65153386117666
+              ],
+              [
+                24.717772348756125,
+                17.45316400190916
+              ],
+              [
+                24.977542402558807,
+                28.450096279555837
+              ],
+              [
+                16.57988502690134,
+                28.648466138823338
+              ]
+            ],
+            "bbox": {
+              "min_x": 16.320114973098665,
+              "min_y": 17.45316400190916,
+              "max_x": 24.977542402558807,
+              "max_y": 28.648466138823338
+            },
+            "rotation_deg": 1.3531919537796995
+          },
+          {
+            "id": 10,
+            "class": "Underground Access Point",
+            "polygon": [
+              [
+                74.86842105263159,
+                48.699999999999996
+              ],
+              [
+                77.06842105263158,
+                48.699999999999996
+              ],
+              [
+                77.06842105263158,
+                51.099999999999994
+              ],
+              [
+                74.86842105263159,
+                51.099999999999994
+              ]
+            ],
+            "bbox": {
+              "min_x": 74.86842105263159,
+              "min_y": 48.699999999999996,
+              "max_x": 77.06842105263158,
+              "max_y": 51.099999999999994
+            }
+          },
+          {
+            "id": 11,
+            "class": "Underground Service Facility",
+            "polygon": [
+              [
+                35.0,
+                26.0
+              ],
+              [
+                42.5,
+                26.0
+              ],
+              [
+                42.5,
+                28.4
+              ],
+              [
+                35.0,
+                28.4
+              ]
+            ]
+          },
+          {
+            "id": 12,
+            "class": "Underground Service Facility",
+            "polygon": [
+              [
+                43.0,
+                26.0
+              ],
+              [
+                50.5,
+                26.0
+              ],
+              [
+                50.5,
+                28.4
+              ],
+              [
+                43.0,
+                28.4
+              ]
+            ]
+          },
+          {
+            "id": 13,
+            "class": "Underground Service Facility",
+            "polygon": [
+              [
+                51.0,
+                26.0
+              ],
+              [
+                58.5,
+                26.0
+              ],
+              [
+                58.5,
+                28.4
+              ],
+              [
+                51.0,
+                28.4
+              ]
+            ]
+          },
+          {
+            "id": 14,
+            "class": "Underground Service Facility",
+            "polygon": [
+              [
+                59.0,
+                26.0
+              ],
+              [
+                66.5,
+                26.0
+              ],
+              [
+                66.5,
+                28.4
+              ],
+              [
+                59.0,
+                28.4
+              ]
+            ]
+          },
+          {
+            "id": 15,
+            "class": "Underground Service Facility",
+            "polygon": [
+              [
+                67.0,
+                26.0
+              ],
+              [
+                74.5,
+                26.0
+              ],
+              [
+                74.5,
+                28.4
+              ],
+              [
+                67.0,
+                28.4
+              ]
+            ]
+          },
+          {
+            "id": 16,
+            "class": "Underground Service Facility",
+            "polygon": [
+              [
+                75.0,
+                26.0
+              ],
+              [
+                82.5,
+                26.0
+              ],
+              [
+                82.5,
+                28.4
+              ],
+              [
+                75.0,
+                28.4
+              ]
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "ablation": {
+    "mode": "full",
+    "historian_enabled": true,
+    "visual_context_enabled": true,
+    "strategy_mode": "library",
+    "planner_mode": "planner",
+    "verifier_mode": "tool",
+    "use_icl": true,
+    "n_branches_override": null
+  },
+  "inference_profile": "fast",
+  "run_seed": 20260726
+}

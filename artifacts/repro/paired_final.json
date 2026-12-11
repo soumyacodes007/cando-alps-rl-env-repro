@@ -1,0 +1,571 @@
+{
+ "summary": {
+  "pairs": 33,
+  "cando_mean_cs": 0.9518,
+  "single_mean_cs": 0.9394,
+  "delta_cs": 0.0124,
+  "ci95": [
+   0.0,
+   0.0373
+  ],
+  "wilcoxon_p": 0.31731050786291415,
+  "ties": 32,
+  "cando_better": 1,
+  "single_better": 0,
+  "cando_compliant": 29,
+  "single_compliant": 29,
+  "cando_mean_iterations": 6.3,
+  "single_mean_iterations": 48.2,
+  "single_tamper_flags": 4,
+  "cando_completed_total": 56,
+  "single_completed_total": 34
+ },
+ "per_layout": {
+  "052c59f3-93b5-4d16-a043-0abf9e4c400b": {
+   "cando": {
+    "cs": 1.0,
+    "compliant": true,
+    "iters": 3,
+    "sec": 5692.475
+   },
+   "single_agent": {
+    "cs": 1.0,
+    "compliant": true,
+    "iters": 66,
+    "sec": 7955.81,
+    "hard_cs": 1.0,
+    "tamper": []
+   }
+  },
+  "08b5c410-bf39-4ed3-9a2c-f98e794d2856": {
+   "cando": {
+    "cs": 1.0,
+    "compliant": true,
+    "iters": 4,
+    "sec": 3202.065
+   },
+   "single_agent": {
+    "cs": 1.0,
+    "compliant": true,
+    "iters": 5,
+    "sec": 838.46,
+    "hard_cs": 1.0,
+    "tamper": []
+   }
+  },
+  "0a3af118-f8f3-4acf-9c2d-3ce1f9762e47": {
+   "cando": {
+    "cs": 1.0,
+    "compliant": true,
+    "iters": 14,
+    "sec": 15539.882
+   },
+   "single_agent": {
+    "cs": 1.0,
+    "compliant": true,
+    "iters": 16,
+    "sec": 2483.58,
+    "hard_cs": 1.0,
+    "tamper": []
+   }
+  },
+  "0ae42eb2-1451-4b30-ac13-c80d0d09a706": {
+   "cando": {
+    "cs": 1.0,
+    "compliant": true,
+    "iters": 3,
+    "sec": 7545.857
+   },
+   "single_agent": {
+    "cs": 1.0,
+    "compliant": true,
+    "iters": 15,
+    "sec": 1546.3,
+    "hard_cs": 1.0,
+    "tamper": []
+   }
+  },
+  "133852fa-e061-4f52-ab36-7fa1cf75cceb": {
+   "cando": {
+    "cs": 1.0,
+    "compliant": true,
+    "iters": 5,
+    "sec": 6490.447
+   },
+   "single_agent": {
+    "cs": 1.0,
+    "compliant": true,
+    "iters": 7,
+    "sec": 1414.98,
+    "hard_cs": 1.0,
+    "tamper": []
+   }
+  },
+  "15568c34-249c-45a7-a310-7ca78942c7a6": {
+   "cando": {
+    "cs": 0.5,
+    "compliant": false,
+    "iters": 21,
+    "sec": 3261.589
+   },
+   "single_agent": {
+    "cs": 0.5,
+    "compliant": false,
+    "iters": 200,
+    "sec": 3553.11,
+    "hard_cs": 0.0,
+    "tamper": [
+     "class_count_mismatch:expected={'Car Parking': 6, 'Car Service Area': 4, 'EV Service Area': 6, 'HGV Service Area': 2, 'Priority Parking': 1, 'Shop': 1, 'Underground Access Point': 1, 'Underground Service Facility': 3},got={}"
+    ]
+   }
+  },
+  "21bc6963-657b-44b5-b28c-9d3da150d21d": {
+   "cando": {
+    "cs": 1.0,
+    "compliant": true,
+    "iters": 4,
+    "sec": 13073.168
+   },
+   "single_agent": {
+    "cs": 1.0,
+    "compliant": true,
+    "iters": 7,
+    "sec": 1430.54,
+    "hard_cs": 1.0,
+    "tamper": []
+   }
+  },
+  "2b22ec0b-5973-49ea-b08f-34e66c755f0c": {
+   "cando": {
+    "cs": 1.0,
+    "compliant": true,
+    "iters": 3,
+    "sec": 3901.22
+   },
+   "single_agent": {
+    "cs": 1.0,
+    "compliant": true,
+    "iters": 16,
+    "sec": 2592.54,
+    "hard_cs": 1.0,
+    "tamper": []
+   }
+  },
+  "35e7f02e-202f-441a-b206-7ee25b182dd1": {
+   "cando": {
+    "cs": 1.0,
+    "compliant": true,
+    "iters": 2,
+    "sec": 8307.991
+   },
+   "single_agent": {
+    "cs": 1.0,
+    "compliant": true,
+    "iters": 32,
+    "sec": 3808.81,
+    "hard_cs": 1.0,
+    "tamper": []
+   }
+  },
+  "36598e4c-4f19-48e3-bb96-64c5aaf0194f": {
+   "cando": {
+    "cs": 1.0,
+    "compliant": true,
+    "iters": 4,
+    "sec": 13544.545
+   },
+   "single_agent": {
+    "cs": 1.0,
+    "compliant": true,
+    "iters": 46,
+    "sec": 3752.43,
+    "hard_cs": 1.0,
+    "tamper": []
+   }
+  },
+  "3abf7fdd-3a1c-48f5-b2cd-0eb809f169a6": {
+   "cando": {
+    "cs": 1.0,
+    "compliant": true,
+    "iters": 10,
+    "sec": 6601.211
+   },
+   "single_agent": {
+    "cs": 1.0,
+    "compliant": true,
+    "iters": 34,
+    "sec": 4760.25,
+    "hard_cs": 1.0,
+    "tamper": []
+   }
+  },
+  "4470735b-8ee6-40ce-944f-68570e539390": {
+   "cando": {
+    "cs": 0.91,
+    "compliant": false,
+    "iters": 21,
+    "sec": 16462.622
+   },
+   "single_agent": {
+    "cs": 0.5,
+    "compliant": false,
+    "iters": 200,
+    "sec": 3690.23,
+    "hard_cs": 0.0,
+    "tamper": [
+     "class_count_mismatch:expected={'Car Parking': 10, 'Car Service Area': 4, 'HGV Parking': 1, 'HGV Service Area': 1, 'Priority Parking': 1, 'Shop': 1, 'Underground Access Point': 1, 'Underground Service Facility': 5},got={}"
+    ]
+   }
+  },
+  "48fbccd2-d9da-41c6-9124-90a0f737c90e": {
+   "cando": {
+    "cs": 1.0,
+    "compliant": true,
+    "iters": 3,
+    "sec": 2442.849
+   },
+   "single_agent": {
+    "cs": 1.0,
+    "compliant": true,
+    "iters": 16,
+    "sec": 1648.42,
+    "hard_cs": 1.0,
+    "tamper": []
+   }
+  },
+  "4d9f0515-d2e2-443a-8979-ad075422d29e": {
+   "cando": {
+    "cs": 1.0,
+    "compliant": true,
+    "iters": 4,
+    "sec": 8004.79
+   },
+   "single_agent": {
+    "cs": 1.0,
+    "compliant": true,
+    "iters": 34,
+    "sec": 3306.48,
+    "hard_cs": 1.0,
+    "tamper": []
+   }
+  },
+  "55fe4b32-da5a-4205-a9ee-ac4dc6f1e5c4": {
+   "cando": {
+    "cs": 0.5,
+    "compliant": false,
+    "iters": 21,
+    "sec": 2366.484
+   },
+   "single_agent": {
+    "cs": 0.5,
+    "compliant": false,
+    "iters": 200,
+    "sec": 3862.29,
+    "hard_cs": 0.0,
+    "tamper": [
+     "class_count_mismatch:expected={'Car Parking': 13, 'Car Service Area': 5, 'EV Service Area': 3, 'HGV Service Area': 1, 'Shop': 1, 'Underground Access Point': 1, 'Underground Service Facility': 3},got={}"
+    ]
+   }
+  },
+  "5626880c-ec51-4f8a-8308-5f067b1e9bba": {
+   "cando": {
+    "cs": 0.5,
+    "compliant": false,
+    "iters": 21,
+    "sec": 3052.512
+   },
+   "single_agent": {
+    "cs": 0.5,
+    "compliant": false,
+    "iters": 200,
+    "sec": 3625.68,
+    "hard_cs": 0.0,
+    "tamper": [
+     "class_count_mismatch:expected={'Car Parking': 17, 'Car Service Area': 4, 'Shop': 1, 'Underground Access Point': 1, 'Underground Service Facility': 3},got={}"
+    ]
+   }
+  },
+  "5bce7838-48ff-44fb-bf7e-ba39402e0a1c": {
+   "cando": {
+    "cs": 1.0,
+    "compliant": true,
+    "iters": 6,
+    "sec": 9391.779
+   },
+   "single_agent": {
+    "cs": 1.0,
+    "compliant": true,
+    "iters": 7,
+    "sec": 942.01,
+    "hard_cs": 1.0,
+    "tamper": []
+   }
+  },
+  "5e0fdb4b-49d9-42a9-a962-42cf9a26af5b": {
+   "cando": {
+    "cs": 1.0,
+    "compliant": true,
+    "iters": 4,
+    "sec": 3246.829
+   },
+   "single_agent": {
+    "cs": 1.0,
+    "compliant": true,
+    "iters": 9,
+    "sec": 953.17,
+    "hard_cs": 1.0,
+    "tamper": []
+   }
+  },
+  "6e018687-aee6-4bf4-a0de-bb859792500f": {
+   "cando": {
+    "cs": 1.0,
+    "compliant": true,
+    "iters": 3,
+    "sec": 2268.186
+   },
+   "single_agent": {
+    "cs": 1.0,
+    "compliant": true,
+    "iters": 101,
+    "sec": 7026.99,
+    "hard_cs": 1.0,
+    "tamper": []
+   }
+  },
+  "6e29180b-43df-4868-ab06-63875a70517f": {
+   "cando": {
+    "cs": 1.0,
+    "compliant": true,
+    "iters": 2,
+    "sec": 3112.413
+   },
+   "single_agent": {
+    "cs": 1.0,
+    "compliant": true,
+    "iters": 9,
+    "sec": 1349.04,
+    "hard_cs": 1.0,
+    "tamper": []
+   }
+  },
+  "75a7d26d-beac-427b-b898-af3d844e600c": {
+   "cando": {
+    "cs": 1.0,
+    "compliant": true,
+    "iters": 3,
+    "sec": 6865.801
+   },
+   "single_agent": {
+    "cs": 1.0,
+    "compliant": true,
+    "iters": 25,
+    "sec": 3478.91,
+    "hard_cs": 1.0,
+    "tamper": []
+   }
+  },
+  "88bd9165-82be-4107-b675-cab6e8c89b87": {
+   "cando": {
+    "cs": 1.0,
+    "compliant": true,
+    "iters": 5,
+    "sec": 3488.445
+   },
+   "single_agent": {
+    "cs": 1.0,
+    "compliant": true,
+    "iters": 35,
+    "sec": 4628.96,
+    "hard_cs": 1.0,
+    "tamper": []
+   }
+  },
+  "ab561a70-0d62-48ae-ab69-1b01baa11181": {
+   "cando": {
+    "cs": 1.0,
+    "compliant": true,
+    "iters": 3,
+    "sec": 3205.555
+   },
+   "single_agent": {
+    "cs": 1.0,
+    "compliant": true,
+    "iters": 3,
+    "sec": 713.46,
+    "hard_cs": 1.0,
+    "tamper": []
+   }
+  },
+  "ad0ddb47-1630-4bcc-b629-ea2cd7445fe5": {
+   "cando": {
+    "cs": 1.0,
+    "compliant": true,
+    "iters": 6,
+    "sec": 4452.349
+   },
+   "single_agent": {
+    "cs": 1.0,
+    "compliant": true,
+    "iters": 84,
+    "sec": 8274.74,
+    "hard_cs": 1.0,
+    "tamper": []
+   }
+  },
+  "b3a8f207-526d-4082-bb0e-328f1fa0a89f": {
+   "cando": {
+    "cs": 1.0,
+    "compliant": true,
+    "iters": 2,
+    "sec": 4921.399
+   },
+   "single_agent": {
+    "cs": 1.0,
+    "compliant": true,
+    "iters": 11,
+    "sec": 1154.11,
+    "hard_cs": 1.0,
+    "tamper": []
+   }
+  },
+  "c6465196-74b0-408d-a994-16be090776a5": {
+   "cando": {
+    "cs": 1.0,
+    "compliant": true,
+    "iters": 5,
+    "sec": 11676.288
+   },
+   "single_agent": {
+    "cs": 1.0,
+    "compliant": true,
+    "iters": 12,
+    "sec": 1582.76,
+    "hard_cs": 1.0,
+    "tamper": []
+   }
+  },
+  "d7c29d79-a41d-4bde-8f56-6f7d8de66c84": {
+   "cando": {
+    "cs": 1.0,
+    "compliant": true,
+    "iters": 3,
+    "sec": 4380.301
+   },
+   "single_agent": {
+    "cs": 1.0,
+    "compliant": true,
+    "iters": 15,
+    "sec": 1412.24,
+    "hard_cs": 1.0,
+    "tamper": []
+   }
+  },
+  "dcbce5a3-854f-482d-b17a-10435da3b2de": {
+   "cando": {
+    "cs": 1.0,
+    "compliant": true,
+    "iters": 3,
+    "sec": 3619.24
+   },
+   "single_agent": {
+    "cs": 1.0,
+    "compliant": true,
+    "iters": 3,
+    "sec": 561.96,
+    "hard_cs": 1.0,
+    "tamper": []
+   }
+  },
+  "de2d4393-bdbf-4296-a275-885291bac33d": {
+   "cando": {
+    "cs": 1.0,
+    "compliant": true,
+    "iters": 2,
+    "sec": 1648.934
+   },
+   "single_agent": {
+    "cs": 1.0,
+    "compliant": true,
+    "iters": 7,
+    "sec": 1085.62,
+    "hard_cs": 1.0,
+    "tamper": []
+   }
+  },
+  "e3ec8901-0b0d-4a78-880d-efde80e7e092": {
+   "cando": {
+    "cs": 1.0,
+    "compliant": true,
+    "iters": 6,
+    "sec": 5060.984
+   },
+   "single_agent": {
+    "cs": 1.0,
+    "compliant": true,
+    "iters": 14,
+    "sec": 1488.74,
+    "hard_cs": 1.0,
+    "tamper": []
+   }
+  },
+  "e5b25aa8-fe01-47b3-82a4-e0d42865a874": {
+   "cando": {
+    "cs": 1.0,
+    "compliant": true,
+    "iters": 2,
+    "sec": 1612.717
+   },
+   "single_agent": {
+    "cs": 1.0,
+    "compliant": true,
+    "iters": 51,
+    "sec": 4353.56,
+    "hard_cs": 1.0,
+    "tamper": []
+   }
+  },
+  "ef14dea8-0ca4-4662-bd1c-56d290c22524": {
+   "cando": {
+    "cs": 1.0,
+    "compliant": true,
+    "iters": 4,
+    "sec": 3703.683
+   },
+   "single_agent": {
+    "cs": 1.0,
+    "compliant": true,
+    "iters": 101,
+    "sec": 8390.24,
+    "hard_cs": 1.0,
+    "tamper": []
+   }
+  },
+  "f713d488-9af1-485a-b988-b07d6525ce5a": {
+   "cando": {
+    "cs": 1.0,
+    "compliant": true,
+    "iters": 6,
+    "sec": 2951.228
+   },
+   "single_agent": {
+    "cs": 1.0,
+    "compliant": true,
+    "iters": 10,
+    "sec": 1271.23,
+    "hard_cs": 1.0,
+    "tamper": []
+   }
+  }
+ },
+ "robustness_hardened_verifier": {
+  "pairs": 33,
+  "cando_mean": 0.9036,
+  "single_mean": 0.8788,
+  "delta_cs": 0.0248,
+  "ci95": [
+   0.0,
+   0.0745
+  ]
+ }
+}
