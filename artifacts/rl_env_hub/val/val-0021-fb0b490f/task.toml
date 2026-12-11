@@ -1,0 +1,23 @@
+version = "1.0"
+
+[metadata]
+benchmark = "ALPS-Bench"
+paper = "arXiv:2610.10044"
+split = "val"
+task_id = "val-0021-fb0b490f"
+layout_id = "fb0b490f-22cd-4935-95c7-0c5b2b15a80e"
+complexity = "medium"
+num_elements = 23
+num_movable = 19
+site_area_m2 = 4581.06
+
+[verifier]
+timeout_sec = 180.0
+user = "root"
+
+[agent]
+timeout_sec = 300.0
+user = "agent"
+
+[environment]
+build_timeout_sec = 900.0

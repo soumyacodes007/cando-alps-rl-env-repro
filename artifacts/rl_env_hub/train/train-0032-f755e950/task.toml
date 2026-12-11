@@ -1,0 +1,23 @@
+version = "1.0"
+
+[metadata]
+benchmark = "ALPS-Bench"
+paper = "arXiv:2610.10044"
+split = "train"
+task_id = "train-0032-f755e950"
+layout_id = "f755e950-ef4e-47b6-ac29-3cccd7fd1cef"
+complexity = "easy"
+num_elements = 14
+num_movable = 11
+site_area_m2 = 1087.47
+
+[verifier]
+timeout_sec = 180.0
+user = "root"
+
+[agent]
+timeout_sec = 300.0
+user = "agent"
+
+[environment]
+build_timeout_sec = 900.0

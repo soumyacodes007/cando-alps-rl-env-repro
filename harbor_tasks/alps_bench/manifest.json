@@ -1,0 +1,215 @@
+{
+  "benchmark": "ALPS-Bench",
+  "task_format": "harbor task.toml (version 1.0)",
+  "max_elements_filter": 24,
+  "dropped_train_contamination_ids": [
+    "train-0367-81c4a513"
+  ],
+  "counts": {
+    "train": 10,
+    "val": 10,
+    "total": 20
+  },
+  "tasks": [
+    {
+      "task_id": "train-0001-16c4200e",
+      "split": "train",
+      "layout_id": "16c4200e-8744-4f7f-8fcd-e4ab74b3ce36",
+      "complexity": "easy",
+      "num_elements": 15,
+      "num_movable": 12,
+      "site_area_m2": 2221.21,
+      "path": "harbor_tasks/alps_bench/train/train-0001-16c4200e"
+    },
+    {
+      "task_id": "train-0000-2a9d53a4",
+      "split": "train",
+      "layout_id": "2a9d53a4-19db-4c44-ad6d-9d13271da249",
+      "complexity": "medium",
+      "num_elements": 20,
+      "num_movable": 17,
+      "site_area_m2": 2726.53,
+      "path": "harbor_tasks/alps_bench/train/train-0000-2a9d53a4"
+    },
+    {
+      "task_id": "train-0017-b0ee8fe3",
+      "split": "train",
+      "layout_id": "b0ee8fe3-a76c-46a1-bc07-4665e16b2882",
+      "complexity": "easy",
+      "num_elements": 18,
+      "num_movable": 13,
+      "site_area_m2": 3090.85,
+      "path": "harbor_tasks/alps_bench/train/train-0017-b0ee8fe3"
+    },
+    {
+      "task_id": "train-0002-2926982b",
+      "split": "train",
+      "layout_id": "2926982b-6662-44f1-9681-32fd2e4f0713",
+      "complexity": "medium",
+      "num_elements": 19,
+      "num_movable": 16,
+      "site_area_m2": 5740.49,
+      "path": "harbor_tasks/alps_bench/train/train-0002-2926982b"
+    },
+    {
+      "task_id": "train-0018-309fcca0",
+      "split": "train",
+      "layout_id": "309fcca0-ffb9-4535-9a6d-2207403fc709",
+      "complexity": "easy",
+      "num_elements": 17,
+      "num_movable": 14,
+      "site_area_m2": 1563.23,
+      "path": "harbor_tasks/alps_bench/train/train-0018-309fcca0"
+    },
+    {
+      "task_id": "train-0003-9b949522",
+      "split": "train",
+      "layout_id": "9b949522-6497-47c7-976c-44147cc170da",
+      "complexity": "medium",
+      "num_elements": 19,
+      "num_movable": 16,
+      "site_area_m2": 1199.97,
+      "path": "harbor_tasks/alps_bench/train/train-0003-9b949522"
+    },
+    {
+      "task_id": "train-0026-3a04e751",
+      "split": "train",
+      "layout_id": "3a04e751-a53e-4d71-b5a1-75934d000569",
+      "complexity": "easy",
+      "num_elements": 17,
+      "num_movable": 14,
+      "site_area_m2": 840.54,
+      "path": "harbor_tasks/alps_bench/train/train-0026-3a04e751"
+    },
+    {
+      "task_id": "train-0004-d778b1a2",
+      "split": "train",
+      "layout_id": "d778b1a2-04bf-453b-8dca-0b8941d69f16",
+      "complexity": "medium",
+      "num_elements": 21,
+      "num_movable": 16,
+      "site_area_m2": 4738.72,
+      "path": "harbor_tasks/alps_bench/train/train-0004-d778b1a2"
+    },
+    {
+      "task_id": "train-0027-d39abc39",
+      "split": "train",
+      "layout_id": "d39abc39-577a-4211-b304-5632c2f70fe4",
+      "complexity": "easy",
+      "num_elements": 18,
+      "num_movable": 15,
+      "site_area_m2": 1900.78,
+      "path": "harbor_tasks/alps_bench/train/train-0027-d39abc39"
+    },
+    {
+      "task_id": "train-0005-e67dc068",
+      "split": "train",
+      "layout_id": "e67dc068-307b-4a23-8496-65a894b44f35",
+      "complexity": "medium",
+      "num_elements": 19,
+      "num_movable": 16,
+      "site_area_m2": 2881.91,
+      "path": "harbor_tasks/alps_bench/train/train-0005-e67dc068"
+    },
+    {
+      "task_id": "val-0011-2b26e8a6",
+      "split": "val",
+      "layout_id": "2b26e8a6-cd36-493e-b0f1-ba7619309cd0",
+      "complexity": "easy",
+      "num_elements": 15,
+      "num_movable": 12,
+      "site_area_m2": 1031.06,
+      "path": "harbor_tasks/alps_bench/val/val-0011-2b26e8a6"
+    },
+    {
+      "task_id": "val-0001-e033996d",
+      "split": "val",
+      "layout_id": "e033996d-ba61-4efb-81b6-ebf02e790aad",
+      "complexity": "medium",
+      "num_elements": 23,
+      "num_movable": 20,
+      "site_area_m2": 4693.99,
+      "path": "harbor_tasks/alps_bench/val/val-0001-e033996d"
+    },
+    {
+      "task_id": "val-0017-bf46cc70",
+      "split": "val",
+      "layout_id": "bf46cc70-60cc-40d7-9fb8-0ed4d7f8481e",
+      "complexity": "easy",
+      "num_elements": 18,
+      "num_movable": 15,
+      "site_area_m2": 2462.09,
+      "path": "harbor_tasks/alps_bench/val/val-0017-bf46cc70"
+    },
+    {
+      "task_id": "val-0006-3d41827e",
+      "split": "val",
+      "layout_id": "3d41827e-8680-469c-a834-61cc6974ea15",
+      "complexity": "medium",
+      "num_elements": 19,
+      "num_movable": 16,
+      "site_area_m2": 2774.55,
+      "path": "harbor_tasks/alps_bench/val/val-0006-3d41827e"
+    },
+    {
+      "task_id": "val-0019-4974c29d",
+      "split": "val",
+      "layout_id": "4974c29d-f2f3-490f-bfeb-2919250de51b",
+      "complexity": "easy",
+      "num_elements": 16,
+      "num_movable": 12,
+      "site_area_m2": 1510.54,
+      "path": "harbor_tasks/alps_bench/val/val-0019-4974c29d"
+    },
+    {
+      "task_id": "val-0009-c7b38354",
+      "split": "val",
+      "layout_id": "c7b38354-4fff-432d-b70a-2a7346619e09",
+      "complexity": "medium",
+      "num_elements": 22,
+      "num_movable": 19,
+      "site_area_m2": 1258.75,
+      "path": "harbor_tasks/alps_bench/val/val-0009-c7b38354"
+    },
+    {
+      "task_id": "val-0023-13d5ba87",
+      "split": "val",
+      "layout_id": "13d5ba87-863f-4844-88fb-163e7a5fb78c",
+      "complexity": "easy",
+      "num_elements": 18,
+      "num_movable": 13,
+      "site_area_m2": 3754.01,
+      "path": "harbor_tasks/alps_bench/val/val-0023-13d5ba87"
+    },
+    {
+      "task_id": "val-0012-898ccf69",
+      "split": "val",
+      "layout_id": "898ccf69-719e-4079-a6f0-52f6d18caa4e",
+      "complexity": "medium",
+      "num_elements": 20,
+      "num_movable": 17,
+      "site_area_m2": 2135.9,
+      "path": "harbor_tasks/alps_bench/val/val-0012-898ccf69"
+    },
+    {
+      "task_id": "val-0026-1660e74f",
+      "split": "val",
+      "layout_id": "1660e74f-6bd3-4e5a-a2da-4b0637e22ac6",
+      "complexity": "easy",
+      "num_elements": 14,
+      "num_movable": 10,
+      "site_area_m2": 2706.0,
+      "path": "harbor_tasks/alps_bench/val/val-0026-1660e74f"
+    },
+    {
+      "task_id": "val-0014-696b4765",
+      "split": "val",
+      "layout_id": "696b4765-f2d6-4004-a3a7-f03c298be6c7",
+      "complexity": "medium",
+      "num_elements": 20,
+      "num_movable": 17,
+      "site_area_m2": 1234.78,
+      "path": "harbor_tasks/alps_bench/val/val-0014-696b4765"
+    }
+  ]
+}

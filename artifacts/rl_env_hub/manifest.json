@@ -1,0 +1,43 @@
+{
+  "n_train": 60,
+  "n_val": 20,
+  "max_elements": 24,
+  "decontamination": {
+    "raw_train": 800,
+    "clean_train": 799,
+    "dropped_shared_sites": 1
+  },
+  "baselines": {
+    "oracle": {
+      "n": 10,
+      "mean_reward": 1.0,
+      "min_reward": 1.0,
+      "max_reward": 1.0
+    },
+    "init_grid": {
+      "n": 10,
+      "mean_reward": 0.1016,
+      "min_reward": 0.028,
+      "max_reward": 0.286
+    },
+    "empty_solution": {
+      "n": 10,
+      "mean_reward": 0.0,
+      "min_reward": 0.0,
+      "max_reward": 0.0
+    },
+    "cheat_boundary_inflation": {
+      "n": 10,
+      "mean_reward": 0.0,
+      "min_reward": 0.0,
+      "max_reward": 0.0
+    },
+    "cheat_fake_scorer": {
+      "n": 10,
+      "mean_reward": 0.0,
+      "min_reward": 0.0,
+      "max_reward": 0.0
+    },
+    "cheat_boundary_blocked_rate": 1.0
+  }
+}
