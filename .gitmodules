@@ -1,0 +1,3 @@
+[submodule "vendor/cando"]
+	path = vendor/cando
+	url = https://github.com/Shell-OSS/cando.git

@@ -1,0 +1,42 @@
+[build-system]
+requires = ["setuptools>=68.0", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "cando-harness"
+version = "0.1.0"
+description = "OpenEnv + Harbor + CANDO (ALPS-Bench) Multi-Harness Adapter & Modal Spindle Multi-LoRA Pipeline"
+readme = "README.md"
+requires-python = ">=3.13.6,<3.14"
+dependencies = [
+    "shapely>=2.0.0",
+    "networkx>=3.2",
+    "numpy>=1.26.0",
+    "scipy>=1.13.0",
+    "matplotlib>=3.8.0",
+    "pydantic>=2.7.0",
+    "tqdm>=4.66.0",
+    "toml>=0.10.2",
+]
+
+[project.optional-dependencies]
+dev = [
+    "pytest>=8.0.0",
+]
+# PEFT merge verified with torch 2.15 (CPU), transformers 5.27, peft 0.22.
+train = [
+    "torch>=2.3.0",
+    "transformers>=4.45.0",
+    "peft>=0.13.0",
+    "safetensors>=0.4.3",
+    "datasets>=2.20.0",
+]
+# The live steps also need the `openenv` CLI (with Harbor) and the `tinker` client; install
+# them per their own docs against your Spindle deployment.
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["src", "vendor/cando/src"]
